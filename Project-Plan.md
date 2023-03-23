@@ -9,8 +9,8 @@ Mandatory analysis:
 | **Read quality check before trimming**   | Illumina reads (FASTQ)         | Quality report                 | FastQC        |             |            | 15 minutes            |
 | **Read trimming**                        | Illumina reads (FASTQ)         | Trimmed Illumina reads (FASTQ) | Trimmomatic   |             |            | 50 minutes/file       |
 | **Read quality check after trimming**    | Illumina reads (FASTQ)         | Quality report                 | FastQC        |             |            | 15 minutes            |
-| **RNA-Seq read alignment**               | Trimmed Illumina reads (FASTQ) | SAM > BAM                      | BWA, SamTools |             |            | 30 minutes            |
-| **Differential expression analysis**     | Transcriptomic FASTQ           |                                | Hteq          |             |            | 2-7 hours             |
+| **RNA-Seq read alignment**               | Trimmed Illumina reads (FASTQ) | SAM > BAM                      | BWA, SAMtools |             |            | 30 minutes            |
+| **Differential expression analysis**     | Transcriptomic FASTQ           |                                | HtSeq          |             |            | 2-7 hours             |
 
 Extra analysis:
 
@@ -19,7 +19,7 @@ Extra analysis:
 | **Genome assembly with Illumina and Nanopore reads** | Trimmed Illumina and Nanopore FASTQ | FASTQ             | Spades       |             |            | 2 hours               |
 | **Assembly evaluation**                              | FASTQ                               | Evaluation report | MUMmerplot   |             |            | 5 minutes             |
 | **Plasmid identification**                           | FASTQ                               |                   | BLAST        |             |            |                       |
-| **SNPs calling**                                     | FASTQ                               | VCF               | BCFTools     |             |            | 90 minutes            |
+| **SNPs calling**                                     | FASTQ                               | VCF               | BCFtools     |             |            | 90 minutes            |
 | **Evaluate antibiotic resistance potential**         |                                     |                   |              |             |            |                       |
 | **Identify essential genes for growth**              |                                     |                   |              |             |            |                       |
 
