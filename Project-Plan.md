@@ -1,1 +1,11 @@
-...
+| **Step**                                 | **Input**                      | **Output**                     | **Software**  | **Command** | **Status** | **Estimated Runtime** |
+|:----------------------------------------:|:------------------------------:|:------------------------------:|:-------------:|:-----------:|:----------:|:---------------------:|
+| **Genome assembly**                      | PacBio reads (FASTQ)           | FASTQ                          | Canu          |             |            | 4.5 hours             |
+| **Assembly evaluation**                  | FASTQ                          | Evaluation report              | Quast         |             |            | 15 minutes            |
+| **Structural and functional annotation** | FASTQ                          | Annotated FASTQ                | Prokka        |             |            | 5 minutes             |
+| **Synteny comparison**                   |                                |                                |               |             |            |                       |
+| **Read quality check before trimming**   | Illumina reads (FASTQ)         | Quality report                 | FastQC        |             |            | 15 minutes            |
+| **Read trimming**                        | Illumina reads (FASTQ)         | Trimmed Illumina reads (FASTQ) | Trimmomatic   |             |            | 50 minutes/file       |
+| **Read quality check after trimming**    | Illumina reads (FASTQ)         | Quality report                 | FastQC        |             |            | 15 minutes            |
+| **RNA-Seq read alignment**               | Trimmed Illumina reads (FASTQ) | SAM > BAM                      | BWA, SamTools |             |            | 30 minutes            |
+| **Differential expression analysis**     | Transcriptomic FASTQ           |                                | Hteq          |             |            | 2-7 hours             |
