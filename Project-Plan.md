@@ -29,18 +29,19 @@ Extra analysis:
 
 # Data Management
 
-home/  
-|-- raw_data/  
-|   |-- illumina_reads/  
-|   |   `-- <sample_name>.fastq  
-|   |-- pacbio_reads/  
-|   |   `-- <sample_name>.fastq
+<pre>
+home/
+|-- raw_data/
+|   |-- illumina_reads/
+|   |   `-- sample_name.fastq
+|   |-- pacbio_reads/
+|   |   `-- sample_name.fastq
 |   |-- nanopore_reads/
-|   |   `-- <sample_name>.fastq
+|   |   `-- sample_name.fastq
 |   `-- transcriptomic_reads/
-|       `-- <sample_name>.fastq
+|       `-- sample_name.fastq
 |-- trimmed_reads/
-|   `-- <sample_name>.trimmed.fastq
+|   `-- sample_name.trimmed.fastq
 |-- assembly/
 |   |-- pacbio_assembly.fastq
 |   `-- illumina_assembly.fastq
@@ -53,3 +54,4 @@ home/
 |-- quality_checks/
 |   `-- quality_check_output.txt
 `-- scripts
+</pre>
