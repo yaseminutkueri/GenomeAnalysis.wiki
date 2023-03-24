@@ -1,3 +1,7 @@
+# Project Overview
+
+# Planned Steps
+
 Mandatory analysis:
 
 | **Step**                                 | **Input**                      | **Output**                     | **Software**  | **Command** | **Status** | **Estimated Runtime** |
@@ -23,3 +27,29 @@ Extra analysis:
 | **Evaluate antibiotic resistance potential**         |                                     |                   |              |             |            |                       |
 | **Identify essential genes for growth**              |                                     |                   |              |             |            |                       |
 
+# Data Management
+
+home/  
+|-- raw_data/  
+|   |-- illumina_reads/  
+|   |   `-- <sample_name>.fastq  
+|   |-- pacbio_reads/  
+|   |   `-- <sample_name>.fastq
+|   |-- nanopore_reads/
+|   |   `-- <sample_name>.fastq
+|   `-- transcriptomic_reads/
+|       `-- <sample_name>.fastq
+|-- trimmed_reads/
+|   `-- <sample_name>.trimmed.fastq
+|-- assembly/
+|   |-- pacbio_assembly.fastq
+|   `-- illumina_assembly.fastq
+|-- alignment/
+|   `-- rnaseq_alignment.bam
+|-- deg/
+|   `-- deg.output
+|-- variants/
+|   `-- snps.vcf  
+|-- quality_checks/
+|   `-- quality_check_output.txt
+`-- scripts
