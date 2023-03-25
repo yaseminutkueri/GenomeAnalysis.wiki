@@ -1,5 +1,9 @@
 # Project Overview
 
+The aim of the project is to identify the genes that allow _E. faecium_ to grow in human blood using RNA-Seq and Tn-Seq based on the paper titled "RNA-seq and Tn-seq reveal fitness determinants of vancomycin-resistant Enterococcus faecium during growth in human serum" by Zhang et. al.
+
+The raw data that is going to be used includes RNA-Seq (Illumina, PacBio, Nanopore) and Tn-Seq reads.
+
 # Planned Steps
 
 Mandatory analysis:
@@ -20,7 +24,7 @@ Extra analysis:
 
 | **Step**                                             | **Input**                           | **Output**        | **Software** | **Command** | **Status** | **Estimated Runtime** |
 |:----------------------------------------------------:|:-----------------------------------:|:-----------------:|:------------:|:-----------:|:----------:|:---------------------:|
-| **Genome assembly with Illumina and Nanopore reads** | Trimmed Illumina and Nanopore FASTQ | FASTQ             | Spades       |             |            | 2 hours               |
+| **Genome assembly with Illumina and Nanopore reads** | Trimmed Illumina FASTQ and Nanopore FASTA | FASTQ             | Spades       |             |            | 2 hours               |
 | **Assembly evaluation**                              | FASTQ                               | Evaluation report | MUMmerplot   |             |            | 5 minutes             |
 | **Plasmid identification**                           | FASTQ                               |                   | BLAST        |             |            |                       |
 | **SNPs calling**                                     | FASTQ                               | VCF               | BCFtools     |             |            | 90 minutes            |
@@ -32,14 +36,30 @@ Extra analysis:
 <pre>
 home/
 |-- raw_data/
-|   |-- illumina_reads/
-|   |   `-- sample_name.fastq
-|   |-- pacbio_reads/
-|   |   `-- sample_name.fastq
-|   |-- nanopore_reads/
-|   |   `-- sample_name.fastq
-|   `-- transcriptomic_reads/
-|       `-- sample_name.fastq
+|   |-- genomics_data/
+|   |   |-- Illumina/
+|   |   |   |-- E745-1.L500_SZAXPI015146-56_1_clean.fq.gz
+|   |   |   `-- E745-1.L500_SZAXPI015146-56_2_clean.fq.gz
+|   |   |-- Pacbio/
+|   |   |   |-- m131023_233432_42174_c100519312550000001823081209281335_s1_X0.1.subreads.fastq.gz
+|   |   |   |-- m131023_233432_42174_c100519312550000001823081209281335_s1_X0.2.subreads.fastq.gz
+|   |   |   |-- m131023_233432_42174_c100519312550000001823081209281335_s1_X0.3.subreads.fastq.gz
+|   |   |   |-- m131024_200535_42174_c100563672550000001823084212221342_s1_p0.1.subreads.fastq.gz
+|   |   |   |-- m131024_200535_42174_c100563672550000001823084212221342_s1_p0.2.subreads.fastq.gz
+|   |   |   `-- m131024_200535_42174_c100563672550000001823084212221342_s1_p0.3.subreads.fastq.gz
+|   |   `-- Nanopore/
+|   |       `-- E745_all.fasta.gz
+|   `-- transcriptomics_data/
+|       |-- RNA-Seq_BH/
+|       |   `-- sample_name.fastq.gz
+|       |-- RNA-Seq_Serum/
+|       |   `-- sample_name.fastq.gz
+|       |-- Tn-Seq_BHI/
+|       |   `-- sample_name.fastq.gz
+|       |-- Tn-Seq_HSerum/
+|       |   `-- sample_name.fastq.gz
+|       `-- Tn-Seq_Serum/
+|           `-- sample_name.fastq.gz
 |-- trimmed_reads/
 |   `-- sample_name.trimmed.fastq
 |-- assembly/
