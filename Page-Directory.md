@@ -1,3 +1,0 @@
-Click the links below to reach the corresponding page:
-
-- [Project Plan](https://github.com/yaseminutkueri/GenomeAnalysis/wiki/Project-Plan)
