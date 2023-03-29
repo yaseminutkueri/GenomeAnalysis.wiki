@@ -4,6 +4,6 @@
 
 ### 28/03/2023
 
-* Submitted and completed job: FastQC for untrimmed Illumina reads [[script]](https://github.com/yaseminutkueri/GenomeAnalysis/blob/main/scripts/fastqc_quality_pre.sh)
+* Submitted and completed job: FastQC for untrimmed Illumina reads [[script]](https://github.com/yaseminutkueri/GenomeAnalysis/blob/main/scripts/fastqc_quality_pre.sh) [output for file 1](https://github.com/yaseminutkueri/GenomeAnalysis/blob/main/quality_checks/illumina_pre_trimming/E745-1.L500_SZAXPI015146-56_1_clean_fastqc.html) [output for file 2](https://github.com/yaseminutkueri/GenomeAnalysis/blob/main/quality_checks/illumina_pre_trimming/E745-1.L500_SZAXPI015146-56_2_clean_fastqc.html)
 * Submitted and completed job: trimmomatic to trim Illumina reads [[script]](https://github.com/yaseminutkueri/GenomeAnalysis/blob/main/scripts/illumina_trim.sh)
 * Submitted and completed job: Canu assembly for PacBio reads [[script]](https://github.com/yaseminutkueri/GenomeAnalysis/blob/main/scripts/canu_assembly.sh)
