@@ -72,6 +72,12 @@ home/
 |-- variants/
 |   `-- snps.vcf  
 |-- quality_checks/
-|   `-- quality_check_output.txt
-`-- scripts
+|   |-- illumina_fastqc_pre/
+|   |   |-- sample_name.zip
+|   |   `-- sample_name.html
+|   `-- illumina_fastqc_post/
+|       |-- sample_name.zip
+|       `-- sample_name.html
+`-- scripts/
+    `-- script.sh
 </pre>
