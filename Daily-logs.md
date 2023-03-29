@@ -11,3 +11,4 @@
 ### 29/03/2023
 
 * Submitted and completed job: FastQC for trimmed Illumina reads [[script]](https://github.com/yaseminutkueri/GenomeAnalysis/blob/main/scripts/fastqc_quality_post.sh) [[output for file 1]](https://github.com/yaseminutkueri/GenomeAnalysis/blob/main/quality_checks/illumina_post_trimming/illumina_trimmed_paired_1_fastqc.html) [[output for file 2]](https://github.com/yaseminutkueri/GenomeAnalysis/blob/main/quality_checks/illumina_post_trimming/illumina_trimmed_paired_2_fastqc.html)
+* Submitted and completed job: Quast for canu assembly of PacBio reads [[script]](https://github.com/yaseminutkueri/GenomeAnalysis/blob/main/scripts/canu_assembly.sh) [Results](https://github.com/yaseminutkueri/GenomeAnalysis/tree/main/quality_checks/canu_assembly)
