@@ -10,13 +10,13 @@ Mandatory analysis:
 
 | **Step**                                 | **Input**                      | **Output**                     | **Software**  | **Command** | **Status** | **Estimated Runtime** |
 |:----------------------------------------:|:------------------------------:|:------------------------------:|:-------------:|:-----------:|:----------:|:---------------------:|
-| **Genome assembly**                      | PacBio reads (FASTQ)           | FASTQ                          | Canu          |             |            | 4.5 hours             |
-| **Assembly evaluation**                  | FASTQ                          | Evaluation report              | Quast         |             |            | 15 minutes            |
+| **Genome assembly**                      | PacBio reads (FASTQ)           | FASTQ                          | Canu          |     canu [[script]](https://github.com/yaseminutkueri/GenomeAnalysis/blob/main/scripts/canu_assembly.sh)        | Completed           | 4.5 hours             |
+| **Assembly evaluation**                  | FASTQ                          | Evaluation report              | Quast         |     quast.py  [[script]](https://github.com/yaseminutkueri/GenomeAnalysis/blob/main/scripts/quast_assembly_evaluation.sh)      | Completed           | 15 minutes            |
 | **Structural and functional annotation** | FASTQ                          | Annotated FASTQ                | Prokka        |             |            | 5 minutes             |
 | **Synteny comparison**                   |                                |                                |               |             |            |                       |
-| **Read quality check before trimming**   | Illumina reads (FASTQ)         | Quality report                 | FastQC        |             |            | 15 minutes            |
-| **Read trimming**                        | Illumina reads (FASTQ)         | Trimmed Illumina reads (FASTQ) | Trimmomatic   |             |            | 50 minutes/file       |
-| **Read quality check after trimming**    | Illumina reads (FASTQ)         | Quality report                 | FastQC        |             |            | 15 minutes            |
+| **Read quality check before trimming**   | Illumina reads (FASTQ)         | Quality report                 | FastQC        |      fastqc  [[script]](https://github.com/yaseminutkueri/GenomeAnalysis/blob/main/scripts/fastqc_quality_pre.sh)    | Completed           | 15 minutes            |
+| **Read trimming**                        | Illumina reads (FASTQ)         | Trimmed Illumina reads (FASTQ) | Trimmomatic   |     trimmomatic  [[script]](https://github.com/yaseminutkueri/GenomeAnalysis/blob/main/scripts/illumina_trim.sh)       | Completed           | 50 minutes/file       |
+| **Read quality check after trimming**    | Illumina reads (FASTQ)         | Quality report                 | FastQC        |     fastqc [[script]](https://github.com/yaseminutkueri/GenomeAnalysis/blob/main/scripts/fastqc_quality_post.sh)       | Completed           | 15 minutes            |
 | **RNA-Seq read alignment**               | Trimmed Illumina reads (FASTQ) | SAM > BAM                      | BWA, SAMtools |             |            | 30 minutes            |
 | **Differential expression analysis**     | Transcriptomic FASTQ           |                                | HtSeq          |             |            | 2-7 hours             |
 
