@@ -5,12 +5,15 @@
 ### 28/03/2023
 
 * Submitted and completed job: FastQC for untrimmed Illumina reads [[script]](https://github.com/yaseminutkueri/GenomeAnalysis/blob/main/scripts/fastqc_quality_pre.sh) [[Results]](https://github.com/yaseminutkueri/GenomeAnalysis/tree/main/quality_checks/illumina_pre_trimming)
-* Submitted and completed job: trimmomatic to trim Illumina reads [[script]](https://github.com/yaseminutkueri/GenomeAnalysis/blob/main/scripts/illumina_trim.sh)
 * Submitted and completed job: Canu assembly for PacBio reads [[script]](https://github.com/yaseminutkueri/GenomeAnalysis/blob/main/scripts/canu_assembly.sh)
 
 ### 29/03/2023
 
-* Submitted and completed job: FastQC for trimmed Illumina reads [[script]](https://github.com/yaseminutkueri/GenomeAnalysis/blob/main/scripts/fastqc_quality_post.sh)  [[Results]](https://github.com/yaseminutkueri/GenomeAnalysis/tree/main/quality_checks/illumina_post_trimming)
 * Submitted and completed job: Quast for canu assembly of PacBio reads [[script]](https://github.com/yaseminutkueri/GenomeAnalysis/blob/main/scripts/canu_assembly.sh) [[Results]](https://github.com/yaseminutkueri/GenomeAnalysis/tree/main/quality_checks/canu_assembly)
 * Submitted and completed job: Annotating canu assembly of PacBio reads with prokka [[script]](https://github.com/yaseminutkueri/GenomeAnalysis/blob/main/scripts/prokka_assembly_annotation.sh) [[Results]](https://github.com/yaseminutkueri/GenomeAnalysis/tree/main/annotation)
+
+### 10/04/2023
+
+* Submitted and completed job: trimmomatic to trim Illumina reads [[script]](https://github.com/yaseminutkueri/GenomeAnalysis/blob/main/scripts/illumina_trim.sh)
+* Submitted and completed job: FastQC for trimmed Illumina reads [[script]](https://github.com/yaseminutkueri/GenomeAnalysis/blob/main/scripts/fastqc_quality_post.sh)  [[Results]](https://github.com/yaseminutkueri/GenomeAnalysis/tree/main/quality_checks/illumina_post_trimming)
 * Submitted and completed job: Alignment of paired end RNASeq reads to the assembled genome [[assembly indexing script]](https://github.com/yaseminutkueri/GenomeAnalysis/blob/main/scripts/index_pacbio_assembly.sh) [[alignment job submitter script]](https://github.com/yaseminutkueri/GenomeAnalysis/blob/main/scripts/rna_seq_alignment_job_submitter.sh) [[alignment script]](https://github.com/yaseminutkueri/GenomeAnalysis/blob/main/scripts/rna_seq_alignment_pe.sh)
