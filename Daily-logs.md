@@ -22,3 +22,5 @@
 ### 11/04/2023
 
 * Submitted and completed job: Assembly of Illumina and Nanopore reads with Spades [[script]](https://github.com/yaseminutkueri/GenomeAnalysis/blob/main/scripts/spades_assembly.sh)
+* Submitted and completed job: Evaluation of Canu assembly with Mummerplot [[script]](https://github.com/yaseminutkueri/GenomeAnalysis/blob/main/scripts/mummerplot_assembly_evaluation.sh)
+
