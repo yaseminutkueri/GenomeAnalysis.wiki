@@ -19,7 +19,7 @@
 * Submitted and completed job: Alignment of paired end RNASeq reads to the assembled genome [[assembly indexing script]](https://github.com/yaseminutkueri/GenomeAnalysis/blob/main/scripts/index_pacbio_assembly.sh) [[alignment job submitter script]](https://github.com/yaseminutkueri/GenomeAnalysis/blob/main/scripts/rna_seq_alignment_job_submitter.sh) [[alignment script]](https://github.com/yaseminutkueri/GenomeAnalysis/blob/main/scripts/rna_seq_alignment_pe.sh)
 * Submitted and completed job: Differential expression analysis between rich medium and heat-inactivated serum   [[script]](https://github.com/yaseminutkueri/GenomeAnalysis/blob/main/scripts/deg.sh)
 
-### 11/04/2023
+### 12/04/2023
 
 * Submitted and completed job: Assembly of Illumina and Nanopore reads with Spades [[script]](https://github.com/yaseminutkueri/GenomeAnalysis/blob/main/scripts/spades_assembly.sh)
 * Submitted and completed job: Evaluation of Canu assembly with Mummerplot [[script]](https://github.com/yaseminutkueri/GenomeAnalysis/blob/main/scripts/mummerplot_assembly_evaluation.sh)
