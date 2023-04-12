@@ -24,7 +24,7 @@ Extra analysis:
 
 |                       **Step**                       |                 **Input**                 |     **Output**    | **Software** | **Command** | **Status** | **Estimated Runtime** | Planned completion date |
 |:----------------------------------------------------:|:-----------------------------------------:|:-----------------:|:------------:|:-----------:|:----------:|:---------------------:|:-----------------------:|
-| **Genome assembly with Illumina and Nanopore reads** | Trimmed Illumina FASTQ and Nanopore FASTA |       FASTQ       |    Spades    |          Completed   |       spades.py   [[script]](https://github.com/yaseminutkueri/GenomeAnalysis/blob/main/scripts/spades_assembly.sh)   |        2 hours        |        11/04/2023       |
+| **Genome assembly with Illumina and Nanopore reads** | Trimmed Illumina FASTQ and Nanopore FASTA |       FASTQ       |    Spades    |         spades.py [[script]](https://github.com/yaseminutkueri/GenomeAnalysis/blob/main/scripts/spades_assembly.sh)   |       Completed   |        2 hours        |        11/04/2023       |
 |                **Assembly evaluation**               |                   FASTQ                   | Evaluation report |  MUMmerplot  |             |            |       5 minutes       |        13/04/2023       |
 |              **Plasmid identification**              |                   FASTQ                   |                   |     BLAST    |             |            |                       |        19/04/2023       |
 |                   **SNPs calling**                   |                   FASTQ                   |        VCF        |   BCFtools   |             |            |       90 minutes      |        19/04/2023       |
