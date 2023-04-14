@@ -9,7 +9,7 @@
 
 ### 29/03/2023
 
-* Submitted and completed job: Quast for canu assembly of PacBio reads [[script]](https://github.com/yaseminutkueri/GenomeAnalysis/blob/main/scripts/canu_assembly.sh) [[Results]](https://github.com/yaseminutkueri/GenomeAnalysis/tree/main/quality_checks/canu_assembly)
+* Submitted and completed job: Quast for canu assembly of PacBio reads [[script]](https://github.com/yaseminutkueri/GenomeAnalysis/blob/main/scripts/quast_assembly_evaluation_canu_assembly.sh) [[Results]](https://github.com/yaseminutkueri/GenomeAnalysis/tree/main/quality_checks/canu_assembly/quast_evaluation)
 * Submitted and completed job: Annotating canu assembly of PacBio reads with prokka [[script]](https://github.com/yaseminutkueri/GenomeAnalysis/blob/main/scripts/prokka_assembly_annotation.sh) [[Results]](https://github.com/yaseminutkueri/GenomeAnalysis/tree/main/annotation)
 
 ### 10/04/2023
@@ -22,5 +22,10 @@
 ### 12/04/2023
 
 * Submitted and completed job: Assembly of Illumina and Nanopore reads with Spades [[script]](https://github.com/yaseminutkueri/GenomeAnalysis/blob/main/scripts/spades_assembly.sh)
-* Submitted and completed job: Evaluation of Canu assembly with Mummerplot [[script]](https://github.com/yaseminutkueri/GenomeAnalysis/blob/main/scripts/mummerplot_assembly_evaluation.sh)
+* Submitted and completed job: Evaluation of Canu assembly with Mummerplot [[script]](https://github.com/yaseminutkueri/GenomeAnalysis/blob/main/scripts/mummerplot_assembly_evaluation_canu_assembly.sh)[Results](https://github.com/yaseminutkueri/GenomeAnalysis/tree/main/quality_checks/canu_assembly/mummerplot_evaluation)
+
+### 13/04/2023
+
+* Submitted and completed job: Quast for spades assembly of Illumina and Nanopore reads [[script]](https://github.com/yaseminutkueri/GenomeAnalysis/blob/main/scripts/quast_assembly_evaluation_spades_assembly.sh) [[Results]](https://github.com/yaseminutkueri/GenomeAnalysis/tree/main/quality_checks/spades_assembly/quast_eval)
+* Submitted and completed job: Quast for canu and spades assemblies simultaneously [[script]](https://github.com/yaseminutkueri/GenomeAnalysis/blob/main/scripts/quast_assembly_evaluation_both.sh) [[Results]](https://github.com/yaseminutkueri/GenomeAnalysis/tree/main/quality_checks/quast_both_assemblies)
 
