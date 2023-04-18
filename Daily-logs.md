@@ -29,3 +29,6 @@
 * Submitted and completed job: Quast for spades assembly of Illumina and Nanopore reads [[script]](https://github.com/yaseminutkueri/GenomeAnalysis/blob/main/scripts/quast_assembly_evaluation_spades_assembly.sh) [[Results]](https://github.com/yaseminutkueri/GenomeAnalysis/tree/main/quality_checks/spades_assembly/quast_eval)
 * Submitted and completed job: Quast for canu and spades assemblies simultaneously [[script]](https://github.com/yaseminutkueri/GenomeAnalysis/blob/main/scripts/quast_assembly_evaluation_both.sh) [[Results]](https://github.com/yaseminutkueri/GenomeAnalysis/tree/main/quality_checks/quast_both_assemblies)
 
+## 16/04/2023
+
+Submitted and completed job: Blast the Canu assembly against database created from the reference genome for synteny analysis[[script]](https://github.com/yaseminutkueri/GenomeAnalysis/blob/main/scripts/blast_synteny_analysis.sh)
