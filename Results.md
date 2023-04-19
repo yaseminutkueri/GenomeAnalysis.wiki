@@ -45,6 +45,17 @@ Post trimming | <img src="https://github.com/yaseminutkueri/GenomeAnalysis/blob/
 
 ## Plasmid identification
 
+| Contig # |                  Enterococcus faecium strain E745 plasmid with the top BLAST hits                  |                                                                        BLAST hit graph                                                                        |
+|:--------:|:--------------------------------------------------------------------------------------------------:|:-------------------------------------------------------------------------------------------------------------------------------------------------------------:|
+|     2    | Enterococcus faecium strain E745 plasmid pl1, complete sequence (gi\|1072836619\|gb\|CP014530.1\|) |  <img src="https://github.com/yaseminutkueri/GenomeAnalysis/blob/main/synteny_analysis/per_contig_blast/kablammo_plots/contig2.png" width="300" height="300"> |
+|     3    | Enterococcus faecium strain E745 plasmid pl5, complete sequence (gi\|1072836925\|gb\|CP014534.1\|) | <img src=" https://github.com/yaseminutkueri/GenomeAnalysis/blob/main/synteny_analysis/per_contig_blast/kablammo_plots/contig3.png" width="300" height="300"> |
+|     4    | Enterococcus faecium strain E745 plasmid pl1, complete sequence (gi\|1072836619\|gb\|CP014530.1\|) | <img src=" https://github.com/yaseminutkueri/GenomeAnalysis/blob/main/synteny_analysis/per_contig_blast/kablammo_plots/contig4.png" width="300" height="300"> |
+|     5    |  Enterococcus faecium strain E745 plasmid pl2, complete sequence (gi\|1072836838\|gb\|CP014531.1\| | <img src=" https://github.com/yaseminutkueri/GenomeAnalysis/blob/main/synteny_analysis/per_contig_blast/kablammo_plots/contig5.png" width="300" height="300"> |
+|     6    | Enterococcus faecium strain E745 plasmid pl5, complete sequence (gi\|1072836925\|gb\|CP014534.1\|) | <img src=" https://github.com/yaseminutkueri/GenomeAnalysis/blob/main/synteny_analysis/per_contig_blast/kablammo_plots/contig6.png" width="300" height="300"> |
+|     7    | Enterococcus faecium strain E745 plasmid pl4, complete sequence (gi\|1072836895\|gb\|CP014533.1\|) | <img src=" https://github.com/yaseminutkueri/GenomeAnalysis/blob/main/synteny_analysis/per_contig_blast/kablammo_plots/contig7.png" width="300" height="300"> |
+|     8    | Enterococcus faecium strain E745 plasmid pl6, complete sequence (gi\|1072836994\|gb\|CP014535.1\|) | <img src=" https://github.com/yaseminutkueri/GenomeAnalysis/blob/main/synteny_analysis/per_contig_blast/kablammo_plots/contig8.png" width="300" height="300"> |
+|     9    | Enterococcus faecium strain E745 plasmid pl3, complete sequence (gi\|1072836880\|gb\|CP014532.1\|) | <img src=" https://github.com/yaseminutkueri/GenomeAnalysis/blob/main/synteny_analysis/per_contig_blast/kablammo_plots/contig9.png" width="300" height="300"> |
+
 # Transcriptomic Data
 
 ## Differential expression analysis
