@@ -4,8 +4,8 @@
 
 | | Per base sequence quality for read file 1   |  Per base sequence quality for read file 2
 |:-------------------------:|:-------------------------:|:-------------------------:|
-Pre trimming | ![](https://github.com/yaseminutkueri/GenomeAnalysis/blob/main/quality_checks/illumina_pre_trimming/quality_across_bases_1.png)  |  ![](https://github.com/yaseminutkueri/GenomeAnalysis/blob/main/quality_checks/illumina_pre_trimming/quality_across_bases_2.png)
-Post trimming | ![](https://github.com/yaseminutkueri/GenomeAnalysis/blob/main/quality_checks/illumina_post_trimming/quality_across_bases_1.png)  |  ![](https://github.com/yaseminutkueri/GenomeAnalysis/blob/main/quality_checks/illumina_post_trimming/quality_across_bases_2.png)
+Pre trimming | <img src="https://github.com/yaseminutkueri/GenomeAnalysis/blob/main/quality_checks/illumina_pre_trimming/quality_across_bases_1.png" width="350" height="300">  | <img src="https://github.com/yaseminutkueri/GenomeAnalysis/blob/main/quality_checks/illumina_pre_trimming/quality_across_bases_2.png" width="350" height="300"> 
+Post trimming | <img src="https://github.com/yaseminutkueri/GenomeAnalysis/blob/main/quality_checks/illumina_post_trimming/quality_across_bases_1.png" width="350" height="300">   |  <img src="https://github.com/yaseminutkueri/GenomeAnalysis/blob/main/quality_checks/illumina_post_trimming/quality_across_bases_2.png" width="350" height="300"> 
 
 ## Evaluation of the assemblies
 
@@ -29,13 +29,19 @@ Post trimming | ![](https://github.com/yaseminutkueri/GenomeAnalysis/blob/main/q
 
 | GC content plot   |  Cumulative length plot
 |:-------------------------:|:-------------------------:|
-![](https://github.com/yaseminutkueri/GenomeAnalysis/blob/main/quality_checks/quast_both_assemblies/GC_content_plot.png)  |  ![](https://github.com/yaseminutkueri/GenomeAnalysis/blob/main/quality_checks/quast_both_assemblies/cumulative_plot.png)
+<img src="https://github.com/yaseminutkueri/GenomeAnalysis/blob/main/quality_checks/quast_both_assemblies/GC_content_plot.png" width="350" height="300">| <img src="https://github.com/yaseminutkueri/GenomeAnalysis/blob/main/quality_checks/quast_both_assemblies/cumulative_plot.png" width="350" height="300">
 
 ### Evaluation using Mummerplot
+
+| Mummerplot for Canu assembly   |  Mummerplot for Spades assembly
+|:-------------------------:|:-------------------------:|
+<img src="https://github.com/yaseminutkueri/GenomeAnalysis/blob/main/quality_checks/canu_assembly/mummerplot_evaluation/canu_assembly_mummerplot.png" width="300" height="300"> |  <img src="https://github.com/yaseminutkueri/GenomeAnalysis/blob/main/quality_checks/spades_assembly/mummerplot_evaluation/spades_assembly_mummerplot.png" width="300" height="300">
 
 ## Synteny comparison
 
 ### BLAST result
+
+<img src="https://github.com/yaseminutkueri/GenomeAnalysis/blob/main/synteny_analysis/whole_assembly_blast/act_plot.png" width="450" height="350">
 
 ## Plasmid identification
 
