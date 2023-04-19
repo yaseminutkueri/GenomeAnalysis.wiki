@@ -32,3 +32,7 @@
 ## 16/04/2023
 
 Submitted and completed job: Blast the Canu assembly against database created from the reference genome for synteny analysis[[script]](https://github.com/yaseminutkueri/GenomeAnalysis/blob/main/scripts/blast_synteny_analysis.sh)
+
+## 19/04/2023
+
+Submitted and completed job: Blast the contigs from the Canu assembly separately against the nt BLAST database for plasmid identification [[script]](https://github.com/yaseminutkueri/GenomeAnalysis/blob/main/scripts/blast_per_contig.sh)
