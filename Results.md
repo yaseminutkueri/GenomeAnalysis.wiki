@@ -51,6 +51,8 @@ The Mummerplot graphs visualise the comparison between the assembly (y axis) and
 
 ### BLAST result
 
+The Artemis ACT plots of the results of a BLAST query between the Canu assembly and the reference genome shows that contig 1 of the assembly is mapped to the reference. There are two large inversions and two sections that are mapped in the forward direction to the reference genome. However, since this genome is circular, the inversions are actually not two separate regions but one larger region, the same goes for the forward mapped regions. So, our assembly contains one inverse region and the rest is mapped in the forward direction to the reference genome. As shown by the QUAST report, not all of the reference genome is found in our assembly but around 85% can be aligned to the reference. So, we can say with confidence that contig 1 is the genomic DNA of the bacteria 
+
 <img src="https://github.com/yaseminutkueri/GenomeAnalysis/blob/main/synteny_analysis/whole_assembly_blast/act_plot.png" width="450" height="350">
 
 ## Plasmid identification
