@@ -1,20 +1,36 @@
-Reads quality control
+### Reads quality control
 
 - What is the structure of a FASTQ file?
+
+FASTQ files are made up of blocks of 4 lines. The first line starts with an @ symbol and is the identifier. It contains information about the sequence like the run, lane, etc. The second line has the sequence. The third line is a + sign that functions as a separator. The fourth line has the Phred quality score for each base represented with ASCII characters.
+
+<img src="https://compgenomr.github.io/book/images/fastqPic.png" width="400" >
+
 - How is the quality of the data stored in the FASTQ files? How are paired reads
 identified?
+
+The quality for each base is found in the fourth line in each block. The Phred quality scores are encoded as ASCII characters.
+
+<img src="https://www.drive5.com/usearch/manual/qscores.gif" width="400">
+
 - How is the quality of your data?
+
+
+
 - What can generate the issues you observe in your data? Can these cause any
 problems during subsequent analyses?
 
-Reads preprocessing
+
+
+
+### Reads preprocessing
 
 - How many reads have been discarded after trimming?
 - How can this affect your future analyses and results?
 - How is the quality of your data after trimming?
 - What do the LEADING, TRAILING and SLIDINGWINDOW options do?
 
-Genome and Metagenome Assembly
+### Genome and Metagenome Assembly
 
 - What information can you get from the plots and reports given by the assembler (if you get any)?
 - What intermediate steps generate informative output about the assembly?
@@ -27,17 +43,17 @@ Genome and Metagenome Assembly
 - Can you see any other letter apart from AGTC in your assembly? If so, what are
 those?
 
-Assembly evaluation
+### Assembly evaluation
 
 - What do measures like N50, N90, etc. mean? How can they help you evaluate the quality of your assembly? Which measure is the best to summarize the quality of the assembly (N50, number of ORFs, completeness, total size, longest contig ...)
 - How does your assembly compare with the reference assembly? What can have caused the differences?
 - Why do you think your assembly is better/worse than the public one?
 - When running metaQuast for a metagenome, it may happen that very few contigs
 map back to the reference genomes.
-- Is this expected?
-- Does that mean your assembly is bad? Why?
+-  Is this expected?
+-  Does that mean your assembly is bad? Why?
 
-Annotation
+### Annotation
 
 - What types of features are detected by the software? Which ones are more reliable a priori?
 - How many features of each kind are detected in your contigs? Do you detect the same number of features as the authors? How do they differ?
@@ -48,7 +64,7 @@ would you tackle that problem?
 - How comparable are the results obtained from two different structural annotation
 softwares?
 
-Homology search
+### Homology search
 
 - How relevant is the output format that you choose?
 - How do the resulting hits vary when you change the minimum e-value?
@@ -56,7 +72,7 @@ Homology search
 - How important is the number of threads when you blast against a database, or
 against a particular sequence?
 
-Mapping
+### Mapping
 
 - What percentage of your reads map back to your contigs? Why do you think that is?
 - What potential issues can cause mRNA reads not to map properly to genes in the chromosome? Do you expect this to differ between prokaryotic and eukaryotic projects?
@@ -66,7 +82,7 @@ relate to the type of sequencing data you are mapping?
 - What do you interpret from your read coverage differences across the genome?
 - Do you see big differences between replicates?
 
-Post-mapping analyses
+### Post-mapping analyses
 
 - What is the structure of a SAM file, and how does it relate to a BAM file?
 - What is the structure of vcf and bcf files?
@@ -75,12 +91,12 @@ Post-mapping analyses
 - What is the difference between the variant quality, the mapping quality and the fastq quality?
 - How are these variants distributed along the genome?
 
-Read counting
+### Read counting
 
 - What is the distribution of the counts per gene? Are most genes expressed? How many counts would indicate that a gene is expressed?
 - In the metagenomics project, the data doesn’t offer enough statistical power for a differential expression analysis. Why not? What can you still tell from the data only from the read counts?
 
-Expression analyses
+### Expression analyses
 
 - If your expression results differ from those in the published article, why could it be?
 - How do the different samples and replicates cluster together?
@@ -92,9 +108,3 @@ DESeq do it?
 - What would you do to increase the statistical power of your expression analysis?
 - In the metagenomics project, the data doesn’t offer enough statistical power for a
 differential expression analysis. Why not? What can you still tell from the data?
-
-
-
-
-
-
