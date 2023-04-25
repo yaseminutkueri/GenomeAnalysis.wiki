@@ -2,6 +2,8 @@
 
 ## FastQC results for Illumina reads before and after trimming
 
+The Illumina reads were trimmed. So, the initial quality check results showed no adapters in the sequences and high quality reads. After running the Trimmomatic command, the quality of the reads were maintained. However, while the initial reads were all 90 bp long, the lengths ranged between 76-90 bp after the trimming process. This is because of the SLIDINGWINDOW, LEADING and TRAILING parameters given to the command. The program clips the reads on each end based on the number of bases given for these parameters if the quality is below a threshold. Thus, some reads become shorter even though no adapters have been trimmed. The decline of quality towards the end of the read is expected and even the decreased quality values are in the high range. Overall, the quality of the reads are high and they can be used for future analyses.
+
 | | Per base sequence quality for read file 1   |  Per base sequence quality for read file 2
 |:-------------------------:|:-------------------------:|:-------------------------:|
 Pre trimming | <img src="https://github.com/yaseminutkueri/GenomeAnalysis/blob/main/quality_checks/illumina_pre_trimming/quality_across_bases_1.png" width="350" height="300">  | <img src="https://github.com/yaseminutkueri/GenomeAnalysis/blob/main/quality_checks/illumina_pre_trimming/quality_across_bases_2.png" width="350" height="300"> 
@@ -11,21 +13,27 @@ Post trimming | <img src="https://github.com/yaseminutkueri/GenomeAnalysis/blob/
 
 ### Evaluation using QUAST
 
-|      **Genome statistics**     | **Canu** | **Spades** |
-|:------------------------------:|:--------:|:----------:|
-|     **Genome fraction (%)**    |  99.987  |   98.604   |
-|      **Duplication ratio**     |   1.015  |    1.017   |
-|    **Total aligned length**    |  2807278 |   2773928  |
-|            **NGA50**           |  2763567 |   355919   |
-|            **LGA50**           |     1    |      3     |
-|       **# misassemblies**      |     0    |      0     |
-|  **# mismatches per 100 kbp**  |   4.01   |    13.24   |
-|    **# indels per 100 kbp**    |   4.52   |    0.73    |
-|      **# N's per 100 kbp**     |     0    |      0     |
-|          **# contigs**         |     9    |     27     |
-|       **Largest contig**       |  2763567 |   550349   |
-|        **Total length**        |  3135573 |   3110784  |
-| **Total length (>= 50000 bp)** |  2979568 |   2874787  |
+The Canu assembly covered 85.21% of the genome while the Spades assembly covered 84.269%, which is slightly less. The duplication ratios and total aligned lengtHs are very similar to each other. The main difference between the assemblies comes from the number of contigs. The Canu assembly has 9 contigs while the Spades assembly has 27 contigs. The Canu contigs are longer. 
+
+The LGA50 value shows the minimum number of aligned blocks that cover 50% of the genome. NGA50 shows the shortest aligned block length in the blocks included in the LGA50 count. The blocks are portions of the contigs that have been separated due to misassemblies. For the two assemblies, the LGA50 values are very similar but the NGA50 value of the Canu assembly is higher, which means that the contigs are separated into larger blocks. The Spades assembly has less misassemblies, but it also covers less of the reference genome. The two assemblies show almost identical GC content graphs. 
+
+If we compare the QUAST quality reports, the Canu assembly has performed better as it has larger contigs, covers more of the genome and the number of misassemblies is not much higher than the Spades assembly.
+
+|      **Genome statistics**      | **Canu** | **Spades** |
+|:-------------------------------:|:--------:|:----------:|
+|     **Genome fraction (%)**     |   85.21  |   84.269   |
+|      **Duplication ratio**      |   1.039  |    1.037   |
+|     **Total aligned length**    |  2582278 |   2550646  |
+|            **NGA50**            |   29113  |    25233   |
+|            **LGA50**            |    27    |     28     |
+|       **# misassemblies**       |    188   |     177    |
+| **Misassembled contigs length** |  2763567 |   2716690  |
+|   **# mismatches per 100 kbp**  |  391.89  |   389.15   |
+|     **# indels per 100 kbp**    |   18.77  |    14.63   |
+|          **# contigs**          |     9    |     27     |
+|        **Largest contig**       |  2763567 |   550349   |
+|         **Total length**        |  3135573 |   3110784  |
+|  **Total length (>= 50000 bp)** |  2979568 |   2874787  |
 
 | GC content plot   |  Cumulative length plot
 |:-------------------------:|:-------------------------:|
