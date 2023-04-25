@@ -41,6 +41,8 @@ If we compare the QUAST quality reports, the Canu assembly has performed better 
 
 ### Evaluation using Mummerplot
 
+The Mummerplot graphs visualise the comparison between the assembly (y axis) and the reference genome (x axis). The red dots show the forward aligned regions and the blue shows inversions. For the Canu assembly, there are 4 clear diagonal lines, two of them inversions, that show longer sections that were aligned to the reference genome. The Spades assembly has multiple shorter aligned segments that are spread throughout a higher number of contigs. These graphs show that the Canu assembly has larger sections that are aligned to the reference genome while the Spades assembly does not contain the same regions.
+
 | Mummerplot for Canu assembly   |  Mummerplot for Spades assembly
 |:-------------------------:|:-------------------------:|
 <img src="https://github.com/yaseminutkueri/GenomeAnalysis/blob/main/quality_checks/canu_assembly/mummerplot_evaluation/canu_assembly_mummerplot.png" width="300" height="300"> |  <img src="https://github.com/yaseminutkueri/GenomeAnalysis/blob/main/quality_checks/spades_assembly/mummerplot_evaluation/spades_assembly_mummerplot.png" width="300" height="300">
