@@ -57,6 +57,10 @@ The Artemis ACT plots of the results of a BLAST query between the Canu assembly 
 
 ## Plasmid identification
 
+In order to identify what the other contigs are, they were BLASTed against the nt database. The following table shows the plasmid of Enterococcus faecium strain E745 that had the top hits for each contig. For the plots, the top axis shows the contigs and the bottom axis shows the plasmid. Every hit between the two sequences is plotted on the graph.
+
+Contigs 2, 5, 7 and 9 are mapped almost fully to the plasmids. So, we can say that those contigs correspond to plasmids 1, 2, 4 and 3 respectively. For the other contigs, the hits do not cover the whole plasmid. However, contigs 3 and 6 each cover one half of plasmid 5. This tells us that the sequence that should fully map to plasmid 5 has been split into two contigs, perhaps because the middle sequence is missing or was misassembled. Contig 4 maps to a small part of plasmid 1. Contig 2 has been fully mapped to plasmid 1 so it is possible that contig 4 has been wrongly assembled as a separate contig while the reads are supposed to belong to contig 2. Contig 8 is the only one that maps to a unique plasmid and does not cover the whole sequence. So, we can't confidently say that contig 8 corresponds to plasmid 6.
+
 | Contig # |                  Enterococcus faecium strain E745 plasmid with the top BLAST hits                  |                                                                        BLAST hit graph                                                                        |
 |:--------:|:--------------------------------------------------------------------------------------------------:|:-------------------------------------------------------------------------------------------------------------------------------------------------------------:|
 |     2    | Enterococcus faecium strain E745 plasmid pl1, complete sequence (gi\|1072836619\|gb\|CP014530.1\|) |  <img src="https://github.com/yaseminutkueri/GenomeAnalysis/blob/main/synteny_analysis/per_contig_blast/kablammo_plots/contig2.png" width="300" height="300"> |
