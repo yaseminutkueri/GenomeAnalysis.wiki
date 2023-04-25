@@ -3,7 +3,7 @@
 The aim of the project is to identify the genes that allow _E. faecium_ to grow in human blood using RNA-Seq and Tn-Seq based on the paper titled "RNA-seq and Tn-seq reveal fitness determinants of vancomycin-resistant Enterococcus faecium during growth in human serum" by Zhang et. al.
 
 The raw data that is going to be used includes RNA-Seq (Illumina, PacBio, Nanopore) and Tn-Seq reads.
-The reference genome used to evaluate the quality of the assemblies was obtained from EBI, [sequence code CP014529.1](https://www.ebi.ac.uk/ena/browser/view/CP014529).
+The reference genome used to evaluate the quality of the assemblies was obtained from [EBI](https://www.ncbi.nlm.nih.gov/genome/?term=Enterococcus%20faecium[Organism]&cmd=DetailsSearch).
 
 # Planned Steps
 
