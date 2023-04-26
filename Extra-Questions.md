@@ -42,10 +42,13 @@ The overall quality has not been changed as the data was already high quality pr
 
 <pre>
 
-LEADING: The number of bases that will be trimmed from the beginning of the read if they are low quality based on a specified threshold.
-TRAILING: The number of bases that will be trimmed from the end of the read if they are low quality based on a specified threshold.
-SLIDINGWINDOW: The window size that will be used to interate over the reads and remove the bases that are low quality. 
-It calculates the average quality score of the window and trims the bases if the average is below the threshold.
+LEADING: The number of bases that will be trimmed from the beginning of the read if they are low quality 
+based on a specified threshold.
+TRAILING: The number of bases that will be trimmed from the end of the read if they are low quality 
+based on a specified threshold.
+SLIDINGWINDOW: The window size that will be used to interate over the reads and remove the bases 
+that are low quality. It calculates the average quality score of the window and trims the bases 
+if the average is below the threshold.
 </pre>
 
 ### Genome and Metagenome Assembly
