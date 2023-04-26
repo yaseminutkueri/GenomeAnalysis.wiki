@@ -117,13 +117,35 @@ map back to the reference genomes.
 ### Annotation
 
 - What types of features are detected by the software? Which ones are more reliable a priori?
+
+CDS, tmRNA, tRNA and rRNA have been detected.
+
 - How many features of each kind are detected in your contigs? Do you detect the same number of features as the authors? How do they differ?
+
+CDS | 3118
+-- | --
+tmRNA | 1
+tRNA | 70
+rRNA | 18
+
+
 - Why is it more difficult to do the functional annotation in eukaryotic genomes?
+
+Eukaryotic genomes are more complex than prokaryotic genomes. They have more repeats, noncoding regions, transposons, etc. This means that there are more elements that need to be identified and annotated. Alternative splicing also means that one gene sequence can lead to multiple proteins, which makes it much harder to annotate all possible protein products. Eukaryotic genomes are also have higher variance so it is harder to annotate an unknown genome using the references we have at hand.
+
 - How many genes are annotated as ‘hypothetical protein’? Why is that so? How
 would you tackle that problem?
+
+1372 genes are annotated as hypothetical protein. This means that there is a sequence that should be a protein but there is no known annotation in the database in order to determine its function. In order to find the function of these genes, we can use BLAST to find similar sequences from other organisms or use experimental testing. 
+
 - How can you evaluate the quality of the obtained functional annotation?
+
+
+
 - How comparable are the results obtained from two different structural annotation
 softwares?
+
+
 
 ### Homology search
 
