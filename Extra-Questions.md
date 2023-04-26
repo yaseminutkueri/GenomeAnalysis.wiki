@@ -40,10 +40,13 @@ The overall quality has not been changed as the data was already high quality pr
 
 - What do the LEADING, TRAILING and SLIDINGWINDOW options do?
 
-LEADING: 
-TRAILING:
-SLIDINGWINDOW: 
+<pre>
 
+LEADING: The number of bases that will be trimmed from the beginning of the read if they are low quality based on a specified threshold.
+TRAILING: The number of bases that will be trimmed from the end of the read if they are low quality based on a specified threshold.
+SLIDINGWINDOW: The window size that will be used to interate over the reads and remove the bases that are low quality. 
+It calculates the average quality score of the window and trims the bases if the average is below the threshold.
+</pre>
 
 ### Genome and Metagenome Assembly
 
@@ -71,7 +74,6 @@ A scaffold is a group of contigs that are joined together to assemble a section 
 
 <img src="https://mycocosm.jgi.doe.gov/help/screenshots/contigscaff2.gif" width="400">
 
-
 - What are the k-mers? What k-mer(s) should you use? What are the problems and benefits of choosing a small kmer? And a big k-mer?
 
 A k-mer is a sequence of DNA that is of length k that is obtained from a longer DNA sequence using a sliding window. A big k-mer size allows more specific matches to be found and can relieve problems with repeat regions but it also increases computational complexity. Small k-mer sizes make it easier to compute the assembly but smaller sections are more like to be misassembled especially due to repeats. Since bacterial genomes do not have many repeats, a smaller kmer size is not a big problem for my assembly. However for eukaryotic genomes, a larger kmer size could be required.
@@ -81,20 +83,31 @@ A k-mer is a sequence of DNA that is of length k that is obtained from a longer 
 
 
 
-
 - How different do different assemblers perform for the same data?
 
 
 - Can you see any other letter apart from AGTC in your assembly? If so, what are
 those?
 
+No, there are no other letters in my assemblies.
+
 ### Assembly evaluation
 
 - What do measures like N50, N90, etc. mean? How can they help you evaluate the quality of your assembly? Which measure is the best to summarize the quality of the assembly (N50, number of ORFs, completeness, total size, longest contig ...)
+
+N50 is the length of the shortest contig in the group of contigs that make up 50% of the assembly using the lowest number of contigs. Similarly, N90 is the length of the shortest contig for the group that makes up 90% of the assembly. L50 is the lowest number of contigs that make up 50% of the assembly. Which measure is the best depends on the goal of the assembly. If we want to compare multiple assemblies and determine which one makes up a more complete assembly, we can use N50 values. If we want to look at the genes and are not interested in the whole assembly, the number of ORFs and the completeness can be more important.
+
 - How does your assembly compare with the reference assembly? What can have caused the differences?
+
+
+
 - Why do you think your assembly is better/worse than the public one?
+
+
+
 - When running metaQuast for a metagenome, it may happen that very few contigs
 map back to the reference genomes.
+
 -  Is this expected?
 -  Does that mean your assembly is bad? Why?
 
@@ -130,7 +143,18 @@ relate to the type of sequencing data you are mapping?
 ### Post-mapping analyses
 
 - What is the structure of a SAM file, and how does it relate to a BAM file?
+
+A SAM file stores a sequence alignment. The header section that is at the top of file holds information about the reference that the reads were mapped to and other necessary information. It is followed by the alignment. Each line has 11 mandatory fields shown below. A BAM file is a compressed SAM file.
+
+<img src="https://www.samformat.info/images/sam_format_annotated_example.5108a0cd.jpg" width="500">
+
 - What is the structure of vcf and bcf files?
+
+VCF and BCF files store variant information. The VCF file has a header that gives information about the samples the variants was called from and each of the fields in the file. The BCF file is a more compact representation of the VCF file. 
+
+<img src="https://davetang.github.io/learning_vcf_file/img/vcf_format.png" width="500">
+<img src="https://upload.wikimedia.org/wikipedia/commons/3/39/Binary_BCF_versus_VCF_format.png" width="500">
+
 - How many SNPs and INDELs do you get?
 - How is the quality of those variants?
 - What is the difference between the variant quality, the mapping quality and the fastq quality?
