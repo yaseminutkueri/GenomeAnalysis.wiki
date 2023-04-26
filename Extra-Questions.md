@@ -15,7 +15,7 @@ The quality for each base is found in the fourth line in each block. The Phred q
 
 - How is the quality of your data?
 
-
+As can be seen in the results page, the quality of my reads was high. There were no problems about low quality.
 
 - What can generate the issues you observe in your data? Can these cause any
 problems during subsequent analyses?
@@ -23,23 +23,68 @@ problems during subsequent analyses?
 
 
 
+
 ### Reads preprocessing
 
 - How many reads have been discarded after trimming?
+
+No reads have been discarded.
+
 - How can this affect your future analyses and results?
+
+
+
 - How is the quality of your data after trimming?
+
+The overall quality has not been changed as the data was already high quality pre-trimming and did not have any adapters.
+
 - What do the LEADING, TRAILING and SLIDINGWINDOW options do?
+
+LEADING: 
+TRAILING:
+SLIDINGWINDOW: 
+
 
 ### Genome and Metagenome Assembly
 
 - What information can you get from the plots and reports given by the assembler (if you get any)?
+
+
 - What intermediate steps generate informative output about the assembly?
+
+
 - How many contigs do you expect? How many do you obtain?
+
+I expected one contig for the main chromosome and 1 for each of the 6 plasmids, so 7 in total. The Canu assembly resulted in 9 contigs while the Spades assembly resulted in 27 contigs.
+
 - What is the difference between a ‘contig’ and a ‘unitig’?
+
+A contig is a sequence of DNA that is assembled from reads coming from the same DNA molecule does not contain any gaps.
+
+A unitig can contain gaps. It is obtained by the assembly of reads from the same DNA molecule as well but there might be gaps if the coverage is not sufficient.
+
+So, the main difference is the fact that a contig is contiguous while a unitig can have gaps.
+
 - What is the difference between a ‘contig’ and a ‘scaffold’?
+
+A scaffold is a group of contigs that are joined together to assemble a section of a genome. It might contain gaps between the contigs. 
+
+<img src="https://mycocosm.jgi.doe.gov/help/screenshots/contigscaff2.gif" width="400">
+
+
 - What are the k-mers? What k-mer(s) should you use? What are the problems and benefits of choosing a small kmer? And a big k-mer?
+
+A k-mer is a sequence of DNA that is of length k that is obtained from a longer DNA sequence using a sliding window. A big k-mer size allows more specific matches to be found and can relieve problems with repeat regions but it also increases computational complexity. Small k-mer sizes make it easier to compute the assembly but smaller sections are more like to be misassembled especially due to repeats. Since bacterial genomes do not have many repeats, a smaller kmer size is not a big problem for my assembly. However for eukaryotic genomes, a larger kmer size could be required.
+
+
 - Some assemblers can include a read-correction step before doing the assembly. What is this step doing?
+
+
+
+
 - How different do different assemblers perform for the same data?
+
+
 - Can you see any other letter apart from AGTC in your assembly? If so, what are
 those?
 
