@@ -20,9 +20,7 @@ As can be seen in the results page, the quality of my reads was high. There were
 - What can generate the issues you observe in your data? Can these cause any
 problems during subsequent analyses?
 
-
-
-
+I do not observe issues in my data but some possible reasons for issues could be errors caused by the sequencing method used and low quality of the samples being sequenced. For example, Illumina sequencing can have GC bias if the GC content varies and might call the wrong base due to the fluorescent lights not being read properly. PacBio sequencing has problems with indels and Nanopore sequencing can't read repeat regions accurately. 
 
 ### Reads preprocessing
 
@@ -36,7 +34,7 @@ No reads have been discarded.
 
 - How is the quality of your data after trimming?
 
-The overall quality has not been changed as the data was already high quality pre-trimming and did not have any adapters.
+The overall quality has not been changed as the data was already high quality pre-trimming and did not have any adapters. The lengths of some reads decreased due to the trimming of low quality bases but overall, the read quality is still high.
 
 - What do the LEADING, TRAILING and SLIDINGWINDOW options do?
 
@@ -56,7 +54,9 @@ if the average is below the threshold.
 - What information can you get from the plots and reports given by the assembler (if you get any)?
 
 
+
 - What intermediate steps generate informative output about the assembly?
+
 
 
 - How many contigs do you expect? How many do you obtain?
@@ -84,7 +84,7 @@ A k-mer is a sequence of DNA that is of length k that is obtained from a longer 
 
 - Some assemblers can include a read-correction step before doing the assembly. What is this step doing?
 
-
+Read correction is the step where the assembler corrects errors in the reads before the assembly starts. It can fix base calling errors and other errors caused by the sequencing method used. It is especially important when using reads from PacBio or Nanopore which are methods with intrinsic errors.
 
 - How different do different assemblers perform for the same data?
 
@@ -140,10 +140,11 @@ would you tackle that problem?
 
 - How can you evaluate the quality of the obtained functional annotation?
 
-
+We can compare out annotations to literature, if it exists. We can check for universally conserved genes and sequences as we would expect to find those in our assembly as well. 
 
 - How comparable are the results obtained from two different structural annotation
 softwares?
+
 
 
 
@@ -155,16 +156,16 @@ The output format determines if the output is human readable or if it can be use
 
 - How do the resulting hits vary when you change the minimum e-value?
 
-
+The minimum e-value is used to filter results based on their statistical significance. It is similar to a p value but it is specific to BLAST. The e-value is the number of hits that are expected to be seen with the given score or better by chance. A lower e value means a more significant match. So, a lower threshold will lead to less results being shown but their statistical significance will be high. A higher threshold will show more results that are not as significant.
 
 - How is the alignment score calculated?
 
-
+The BLAST alignment score is calculated by assigning a score to each pair and adding those scores up. The score values are determined by commonly used matrices like BLOSUM and PAM. Gaps have specific penalties that can be determined by the user.  
 
 - How important is the number of threads when you blast against a database, or
 against a particular sequence?
 
-
+A higher number of threads means that our analysis will go faster but it will require more memory. For BLASTing against a database, it is very helpful to use multiple threads as there are more sequences to be scanned. When BLASTing against a single sequence, there is no need for multiple threads as the process will be fast with just one thread anyways.
 
 ### Mapping
 
@@ -199,6 +200,9 @@ VCF and BCF files store variant information. The VCF file has a header that give
 ### Read counting
 
 - What is the distribution of the counts per gene? Are most genes expressed? How many counts would indicate that a gene is expressed?
+
+
+
 - In the metagenomics project, the data doesn’t offer enough statistical power for a differential expression analysis. Why not? What can you still tell from the data only from the read counts?
 
 ### Expression analyses
