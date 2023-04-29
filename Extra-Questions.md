@@ -81,7 +81,6 @@ A scaffold is a group of contigs that are joined together to assemble a section 
 
 A k-mer is a sequence of DNA that is of length k that is obtained from a longer DNA sequence using a sliding window. A big k-mer size allows more specific matches to be found and can relieve problems with repeat regions but it also increases computational complexity. Small k-mer sizes make it easier to compute the assembly but smaller sections are more like to be misassembled especially due to repeats. Since bacterial genomes do not have many repeats, a smaller kmer size is not a big problem for my assembly. However for eukaryotic genomes, a larger kmer size could be required.
 
-
 - Some assemblers can include a read-correction step before doing the assembly. What is this step doing?
 
 Read correction is the step where the assembler corrects errors in the reads before the assembly starts. It can fix base calling errors and other errors caused by the sequencing method used. It is especially important when using reads from PacBio or Nanopore which are methods with intrinsic errors.
@@ -127,7 +126,6 @@ CDS | 3118
 tmRNA | 1
 tRNA | 70
 rRNA | 18
-
 
 - Why is it more difficult to do the functional annotation in eukaryotic genomes?
 
@@ -201,7 +199,7 @@ VCF and BCF files store variant information. The VCF file has a header that give
 
 - What is the distribution of the counts per gene? Are most genes expressed? How many counts would indicate that a gene is expressed?
 
-
+<img src="https://github.com/yaseminutkueri/GenomeAnalysis/blob/main/differential_expression_analysis/gene_expression_counts.png" width="500">
 
 - In the metagenomics project, the data doesn’t offer enough statistical power for a differential expression analysis. Why not? What can you still tell from the data only from the read counts?
 
