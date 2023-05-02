@@ -190,10 +190,7 @@ VCF and BCF files store variant information. The VCF file has a header that give
 <img src="https://davetang.github.io/learning_vcf_file/img/vcf_format.png" width="500">
 <img src="https://upload.wikimedia.org/wikipedia/commons/3/39/Binary_BCF_versus_VCF_format.png" width="500">
 
-- How many SNPs and INDELs do you get?
-- How is the quality of those variants?
 - What is the difference between the variant quality, the mapping quality and the fastq quality?
-- How are these variants distributed along the genome?
 
 ### Read counting
 
@@ -201,7 +198,6 @@ VCF and BCF files store variant information. The VCF file has a header that give
 
 <img src="https://github.com/yaseminutkueri/GenomeAnalysis/blob/main/differential_expression_analysis/gene_expression_counts.png" width="500">
 
-- In the metagenomics project, the data doesn’t offer enough statistical power for a differential expression analysis. Why not? What can you still tell from the data only from the read counts?
 
 ### Expression analyses
 
@@ -213,5 +209,3 @@ use to determine if the result is statistically significant?
 - Do you need a normalization step? What would you normalize against? Does
 DESeq do it?
 - What would you do to increase the statistical power of your expression analysis?
-- In the metagenomics project, the data doesn’t offer enough statistical power for a
-differential expression analysis. Why not? What can you still tell from the data?
