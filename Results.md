@@ -76,7 +76,9 @@ Contigs 2, 5, 7 and 9 are mapped almost fully to the plasmids. So, we can say th
 
 ## Differential expression analysis
 
-HTSeq-count was used to count the reads for each gene in each sample and then Deseq2 was used for the differential expression analysis. The top 40 genes with the most significant adjusted p values were used for the heatmap. 
+HTSeq-count was used to count the reads for each gene in each sample and then Deseq2 was used for the differential expression analysis. The top 40 genes with the most significant adjusted p values and highest Log2FoldChange values were used for the heatmap. 
+
+As can be seen from the heatmap, all but 2 of the top 40 genes are upregulated in the bacteria that grow in the serum. Most noteably, the purX genes that are involved in the purine metabolism are all upregulated in the bacteria that grow in the serum. This is the same result that was obtained in the paper as well. Aside from the purine metabolism, there are three genes involved in petrobactin binding that were also all upregulated and some genes involved in oligopeptide transport. 
 
 <img src="https://github.com/yaseminutkueri/GenomeAnalysis/blob/main/differential_expression_analysis/heatmap.png" width="700">
 
