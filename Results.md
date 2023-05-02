@@ -76,4 +76,49 @@ Contigs 2, 5, 7 and 9 are mapped almost fully to the plasmids. So, we can say th
 
 ## Differential expression analysis
 
-<img src="https://github.com/yaseminutkueri/GenomeAnalysis/blob/main/differential_expression_analysis/heatmap.png" width="500">
+HTSeq-count was used to count the reads for each gene in each sample and then Deseq2 was used for the differential expression analysis. The top 40 genes with the most significant adjusted p values were used for the heatmap. 
+
+<img src="https://github.com/yaseminutkueri/GenomeAnalysis/blob/main/differential_expression_analysis/heatmap.png" width="700">
+
+|  **Annotation ID** |     **Gene name**    |                     **Gene product**                     |
+|:------------------:|:--------------------:|:--------------------------------------------------------:|
+| **EFEADKAH_00193** |        lacC_1        |                Tagatose-6-phosphate kinase               |
+| **EFEADKAH_00310** |        gspA_1        |                 General stress protein A                 |
+| **EFEADKAH_00311** |        gspA_2        |                 General stress protein A                 |
+| **EFEADKAH_00312** | ab initio prediction |                   hypothetical protein                   |
+| **EFEADKAH_00313** | ab initio prediction |                   hypothetical protein                   |
+| **EFEADKAH_00314** |         yghA         |               putative oxidoreductase YghA               |
+| **EFEADKAH_00528** | ab initio prediction |                   hypothetical protein                   |
+| **EFEADKAH_00580** |         ydhF         |                    Oxidoreductase YdhF                   |
+| **EFEADKAH_00581** |         purD         |            Phosphoribosylamine--glycine ligase           |
+| **EFEADKAH_00582** |         purH         |       Bifunctional purine biosynthesis protein PurH      |
+| **EFEADKAH_00583** |         purN         |        Phosphoribosylglycinamide formyltransferase       |
+| **EFEADKAH_00584** |         purM         |      Phosphoribosylformylglycinamidine cyclo-ligase      |
+| **EFEADKAH_00585** |         purF         |              Amidophosphoribosyltransferase              |
+| **EFEADKAH_00586** |         purL         |  Phosphoribosylformylglycinamidine synthase subunit PurL |
+| **EFEADKAH_00587** |         purQ         |  Phosphoribosylformylglycinamidine synthase subunit PurQ |
+| **EFEADKAH_00588** |         purS         |  Phosphoribosylformylglycinamidine synthase subunit PurS |
+| **EFEADKAH_00589** |         purC         | Phosphoribosylaminoimidazole-succinocarboxamide synthase |
+| **EFEADKAH_00663** |        folT_1        |                  Folate transporter FolT                 |
+| **EFEADKAH_00935** | ab initio prediction |                   hypothetical protein                   |
+| **EFEADKAH_00936** | ab initio prediction |                   hypothetical protein                   |
+| **EFEADKAH_00938** | ab initio prediction |                   hypothetical protein                   |
+| **EFEADKAH_00939** | ab initio prediction |                   hypothetical protein                   |
+| **EFEADKAH_00942** | ab initio prediction |                   hypothetical protein                   |
+| **EFEADKAH_00943** | ab initio prediction |                   hypothetical protein                   |
+| **EFEADKAH_00984** | ab initio prediction |                   hypothetical protein                   |
+| **EFEADKAH_01152** | ab initio prediction |                   hypothetical protein                   |
+| **EFEADKAH_01549** |         yclN         |      Petrobactin import system permease protein YclN     |
+| **EFEADKAH_01550** |         yclO         |      Petrobactin import system permease protein YclO     |
+| **EFEADKAH_01552** |         yclQ         |             Petrobactin-binding protein YclQ             |
+| **EFEADKAH_01570** |         bioY2        |                 Biotin transporter BioY2                 |
+| **EFEADKAH_01857** |         lacS         |                     Lactose permease                     |
+| **EFEADKAH_02156** |         celB         |       PTS system cellobiose-specific EIIC component      |
+| **EFEADKAH_02157** | ab initio prediction |                   hypothetical protein                   |
+| **EFEADKAH_02199** |        clpP_1        |      ATP-dependent Clp protease proteolytic subunit      |
+| **EFEADKAH_02307** |         dppE         |              Dipeptide-binding protein DppE              |
+| **EFEADKAH_02309** |         oppB         |    Oligopeptide transport system permease protein OppB   |
+| **EFEADKAH_02310** |         dppC         |     Dipeptide transport system permease protein DppC     |
+| **EFEADKAH_02311** |        oppD_2        |      Oligopeptide transport ATP-binding protein OppD     |
+| **EFEADKAH_02312** |        oppF_2        |      Oligopeptide transport ATP-binding protein OppF     |
+| **EFEADKAH_02313** | ab initio prediction |           IS200/IS605 family transposase ISEfa4          |
