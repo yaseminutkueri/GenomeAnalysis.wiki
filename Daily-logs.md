@@ -41,3 +41,8 @@
 
 * Updated the quality check scripts with the correct reference genome.
 * Wrote the results page with explanations of the obtained graphs.
+
+### 02/05/2023
+
+* Updated the heatmap for differential expression analysis [script](https://github.com/yaseminutkueri/GenomeAnalysis/blob/main/scripts/deseq2_analysis.R)
+* Finalised results section
