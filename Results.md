@@ -75,3 +75,5 @@ Contigs 2, 5, 7 and 9 are mapped almost fully to the plasmids. So, we can say th
 # Transcriptomic Data
 
 ## Differential expression analysis
+
+<img src="https://github.com/yaseminutkueri/GenomeAnalysis/blob/main/differential_expression_analysis/heatmap.png" width="500">
