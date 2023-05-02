@@ -44,5 +44,5 @@
 
 ### 02/05/2023
 
-* Updated the heatmap for differential expression analysis [script](https://github.com/yaseminutkueri/GenomeAnalysis/blob/main/scripts/deseq2_analysis.R)
+* Updated the heatmap for differential expression analysis [[script]](https://github.com/yaseminutkueri/GenomeAnalysis/blob/main/scripts/deseq2_analysis.R)
 * Finalised results section
