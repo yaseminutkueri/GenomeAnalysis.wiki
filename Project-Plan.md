@@ -14,7 +14,7 @@ Mandatory analysis:
 |            **Genome assembly**           |      PacBio reads (FASTQ)      |              FASTQ             |      Canu     |                                                                                                                                          canu [[script]](https://github.com/yaseminutkueri/GenomeAnalysis/blob/main/scripts/canu_assembly.sh)                                                                                                                                         |  Completed |       4.5 hours       |          28/03/2023         |
 |          **Assembly evaluation**         |              FASTQ             |        Evaluation report       |     Quast     |                                                                                                                                 quast.py  [[canu assembly]](https://github.com/yaseminutkueri/GenomeAnalysis/blob/main/scripts/quast_assembly_evaluation_canu_assembly.sh) [[spades assembly]](https://github.com/yaseminutkueri/GenomeAnalysis/blob/main/scripts/quast_assembly_evaluation_spades_assembly.sh) [[both assemblies]](https://github.com/yaseminutkueri/GenomeAnalysis/blob/main/scripts/quast_assembly_evaluation_both.sh)                                                                                                                              |  Completed |       15 minutes      |          29/03/2023         |
 | **Structural and functional annotation** |              FASTQ             |         Annotated FASTQ        |     Prokka    |                                                                                                                                  prokka [[script]](https://github.com/yaseminutkueri/GenomeAnalysis/blob/main/scripts/prokka_assembly_annotation.sh)                                                                                                                                  |  Completed |       5 minutes       |          29/03/2023         |
-|          **Synteny comparison**          |                Canu assembly (FASTA)                |                BLAST report                |         BLAST      |              blastn [script](https://github.com/yaseminutkueri/GenomeAnalysis/blob/main/scripts/blast_synteny_analysis.sh)                                                                                                                                                                                                                                                                                                                                                                         |      Completed     |             5 minutes          |          16/04/2023         |
+|          **Synteny comparison**          |                Canu assembly (FASTA)                |                BLAST report                |         BLAST      |              blastn [[script]](https://github.com/yaseminutkueri/GenomeAnalysis/blob/main/scripts/blast_synteny_analysis.sh)                                                                                                                                                                                                                                                                                                                                                                         |      Completed     |             5 minutes          |          16/04/2023         |
 |  **Read quality check before trimming**  |     Illumina reads (FASTQ)     |         Quality report         |     FastQC    |                                                                                                                                      fastqc  [[script]](https://github.com/yaseminutkueri/GenomeAnalysis/blob/main/scripts/fastqc_quality_pre.sh)                                                                                                                                     |  Completed |       15 minutes      |          28/03/2023         |
 |             **Read trimming**            |     Illumina reads (FASTQ)     | Trimmed Illumina reads (FASTQ) |  Trimmomatic  |                                                                                                                                      trimmomatic  [[script]](https://github.com/yaseminutkueri/GenomeAnalysis/blob/main/scripts/illumina_trim.sh)                                                                                                                                     |  Completed |    50 minutes/file    |          10/04/2023         |
 |   **Read quality check after trimming**  |     Illumina reads (FASTQ)     |         Quality report         |     FastQC    |                                                                                                                                      fastqc [[script]](https://github.com/yaseminutkueri/GenomeAnalysis/blob/main/scripts/fastqc_quality_post.sh)                                                                                                                                     |  Completed |       15 minutes      |          10/04/2023         |
@@ -27,7 +27,7 @@ Extra analysis:
 |:----------------------------------------------------:|:-----------------------------------------:|:-----------------:|:------------:|:-----------:|:----------:|:---------------------:|:-----------------------:|
 | **Genome assembly with Illumina and Nanopore reads** | Trimmed Illumina FASTQ and Nanopore FASTA |       FASTQ       |    Spades    |         spades.py [[script]](https://github.com/yaseminutkueri/GenomeAnalysis/blob/main/scripts/spades_assembly.sh)   |       Completed   |        2 hours        |        12/04/2023       |
 |                **Assembly evaluation**               |                   FASTQ                   | Evaluation report |  MUMmerplot  |   mummer, mummerplot     [[canu assembly]](https://github.com/yaseminutkueri/GenomeAnalysis/blob/main/scripts/mummerplot_assembly_evaluation_canu_assembly.sh) [[spades assembly]](https://github.com/yaseminutkueri/GenomeAnalysis/blob/main/scripts/mummerplot_assembly_evaluation_spades_assembly.sh)        | Completed           |       5 minutes       |        12/04/2023       |
-|              **Plasmid identification**              |                   FASTQ                   |          BLAST results         |     BLAST    |      blastn [script](https://github.com/yaseminutkueri/GenomeAnalysis/blob/main/scripts/blast_per_contig.sh)       |     Completed       |           1 hour per contig            |        19/04/2023       |
+|              **Plasmid identification**              |                   FASTQ                   |          BLAST results         |     BLAST    |      blastn [[script]](https://github.com/yaseminutkueri/GenomeAnalysis/blob/main/scripts/blast_per_contig.sh)       |     Completed       |           1 hour per contig            |        19/04/2023       |
 |                   **SNPs calling**                   |                   FASTQ                   |        VCF        |   BCFtools   |             |            |       90 minutes      |        19/04/2023       |
 |     **Evaluate antibiotic resistance potential**     |                                           |                   |              |             |            |                       |        25/04/2023       |
 |        **Identify essential genes for growth**       |                                           |                   |              |             |            |                       |        25/04/2023       |
@@ -35,50 +35,60 @@ Extra analysis:
 # Data Management
 
 <pre>
-home/
-|-- raw_data/
-|   |-- genomics_data/
-|   |   |-- Illumina/
-|   |   |   |-- E745-1.L500_SZAXPI015146-56_1_clean.fq.gz
-|   |   |   `-- E745-1.L500_SZAXPI015146-56_2_clean.fq.gz
-|   |   |-- Pacbio/
-|   |   |   |-- m131023_233432_42174_c100519312550000001823081209281335_s1_X0.1.subreads.fastq.gz
-|   |   |   |-- m131023_233432_42174_c100519312550000001823081209281335_s1_X0.2.subreads.fastq.gz
-|   |   |   |-- m131023_233432_42174_c100519312550000001823081209281335_s1_X0.3.subreads.fastq.gz
-|   |   |   |-- m131024_200535_42174_c100563672550000001823084212221342_s1_p0.1.subreads.fastq.gz
-|   |   |   |-- m131024_200535_42174_c100563672550000001823084212221342_s1_p0.2.subreads.fastq.gz
-|   |   |   `-- m131024_200535_42174_c100563672550000001823084212221342_s1_p0.3.subreads.fastq.gz
-|   |   `-- Nanopore/
-|   |       `-- E745_all.fasta.gz
-|   `-- transcriptomics_data/
-|       |-- RNA-Seq_BH/
-|       |   `-- sample_name.fastq.gz
-|       |-- RNA-Seq_Serum/
-|       |   `-- sample_name.fastq.gz
-|       |-- Tn-Seq_BHI/
-|       |   `-- sample_name.fastq.gz
-|       |-- Tn-Seq_HSerum/
-|       |   `-- sample_name.fastq.gz
-|       `-- Tn-Seq_Serum/
-|           `-- sample_name.fastq.gz
-|-- trimmed_reads/
-|   `-- sample_name.trimmed.fastq
-|-- assembly/
-|   |-- pacbio_assembly.fastq
-|   `-- illumina_assembly.fastq
-|-- alignment/
-|   `-- rnaseq_alignment.bam
-|-- deg/
-|   `-- deg.output
-|-- variants/
-|   `-- snps.vcf  
-|-- quality_checks/
-|   |-- illumina_fastqc_pre/
-|   |   |-- sample_name.zip
-|   |   `-- sample_name.html
-|   `-- illumina_fastqc_post/
-|       |-- sample_name.zip
-|       `-- sample_name.html
-`-- scripts/
-    `-- script.sh
+.
+├── alignment
+│   └── paired_end
+│       ├── ERR17979*_Serum_aligned.bam
+│       ├── ERR17979*_Serum_aligned.bam.bai
+│       ├── ERR17979*_BH_aligned.bam
+│       └── ERR17979*_BH_aligned.bam.bai
+├── annotation
+│   └── pacbio_assembly_anno.*
+├── assembly
+│   ├── canu_assembly
+│   │   ├── contig_fastas
+│   │   │   └── tig0000000*.fa
+│   │   ├── pacbio.contigs.fasta
+│   └── spades_assembly
+│       ├── contigs.fasta
+├── blast_results
+│   ├── blast_results.tsv
+│   ├── blast_results.xml
+│   └── per_contig
+│       ├── contig_*.tsv
+├── deg
+│   ├── ERR17979*_Serum_aligned.bam.readcounts.txt
+│   └── ERR17979*_BH_aligned.bam.readcounts.txt
+├── quality_checks
+│   ├── both_quast
+│   ├── canu_assembly
+│   │   ├── mummerplot_eval
+│   │   └── quast_eval
+│   ├── illumina_fastqc_post
+│   ├── illumina_fastqc_pre
+│   └── spades_assembly
+│       ├── mummerplot_eval
+│       └── quast_eval
+├── raw_data
+│   ├── genomics_data
+│   │   ├── Illumina -> /proj/genomeanalysis2023/Genome_Analysis/1_Zhang_2017/genomics_data/Illumina/
+│   │   ├── Nanopore -> /proj/genomeanalysis2023/Genome_Analysis/1_Zhang_2017/genomics_data/Nanopore/
+│   │   ├── PacBio -> /proj/genomeanalysis2023/Genome_Analysis/1_Zhang_2017/genomics_data/PacBio/
+│   ├── reference_genome
+│   │   ├── reference.fasta
+│   │   ├── reference.fasta.*
+│   └── transcriptomics_data
+│       ├── RNA-Seq_BH -> /proj/genomeanalysis2023/Genome_Analysis/1_Zhang_2017/transcriptomics_data/RNA-Seq_BH
+│       ├── RNA-Seq_Serum -> /proj/genomeanalysis2023/Genome_Analysis/1_Zhang_2017/transcriptomics_data/RNA-Seq_Serum
+│       ├── Tn-Seq_BHI -> /proj/genomeanalysis2023/Genome_Analysis/1_Zhang_2017/transcriptomics_data/Tn-Seq_BHI
+│       ├── Tn-Seq_HSerum -> /proj/genomeanalysis2023/Genome_Analysis/1_Zhang_2017/transcriptomics_data/Tn-Seq_HSerum
+│       └── Tn-Seq_Serum -> /proj/genomeanalysis2023/Genome_Analysis/1_Zhang_2017/transcriptomics_data/Tn-Seq_Serum
+├── scripts
+│   ├── *.sh
+├── slurm_messages
+│   ├── *.err
+│   ├── *.out
+└── trimmed_data
+    ├── illumina_trimmed_paired_*.fq.gz
+    └── illumina_trimmed_unpaired_*.fq.gz
 </pre>
