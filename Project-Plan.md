@@ -36,59 +36,59 @@ Extra analysis:
 
 <pre>
 .
-├── alignment
-│   └── paired_end
+├── alignment/
+│   └── paired_end/
 │       ├── ERR17979*_Serum_aligned.bam
 │       ├── ERR17979*_Serum_aligned.bam.bai
 │       ├── ERR17979*_BH_aligned.bam
 │       └── ERR17979*_BH_aligned.bam.bai
-├── annotation
+├── annotation/
 │   └── pacbio_assembly_anno.*
-├── assembly
-│   ├── canu_assembly
-│   │   ├── contig_fastas
+├── assembly/
+│   ├── canu_assembly/
+│   │   ├── contig_fastas/
 │   │   │   └── tig0000000*.fa
-│   │   ├── pacbio.contigs.fasta
-│   └── spades_assembly
-│       ├── contigs.fasta
-├── blast_results
+│   │   └── pacbio.contigs.fasta
+│   └── spades_assembly/
+│       └── contigs.fasta
+├── blast_results/
 │   ├── blast_results.tsv
 │   ├── blast_results.xml
-│   └── per_contig
-│       ├── contig_*.tsv
-├── deg
+│   └── per_contig/
+│       └── contig_*.tsv
+├── deg/
 │   ├── ERR17979*_Serum_aligned.bam.readcounts.txt
 │   └── ERR17979*_BH_aligned.bam.readcounts.txt
-├── quality_checks
-│   ├── both_quast
-│   ├── canu_assembly
-│   │   ├── mummerplot_eval
-│   │   └── quast_eval
-│   ├── illumina_fastqc_post
-│   ├── illumina_fastqc_pre
-│   └── spades_assembly
-│       ├── mummerplot_eval
-│       └── quast_eval
-├── raw_data
-│   ├── genomics_data
-│   │   ├── Illumina -> /proj/genomeanalysis2023/Genome_Analysis/1_Zhang_2017/genomics_data/Illumina/
-│   │   ├── Nanopore -> /proj/genomeanalysis2023/Genome_Analysis/1_Zhang_2017/genomics_data/Nanopore/
-│   │   ├── PacBio -> /proj/genomeanalysis2023/Genome_Analysis/1_Zhang_2017/genomics_data/PacBio/
-│   ├── reference_genome
+├── quality_checks/
+│   ├── both_quast/
+│   ├── canu_assembly/
+│   │   ├── mummerplot_eval/
+│   │   └── quast_eval/
+│   ├── illumina_fastqc_post/
+│   ├── illumina_fastqc_pre/
+│   └── spades_assembly/
+│       ├── mummerplot_eval/
+│       └── quast_eval/
+├── raw_data/
+│   ├── genomics_data/
+│   │   ├── Illumina/ -> /proj/genomeanalysis2023/Genome_Analysis/1_Zhang_2017/genomics_data/Illumina/
+│   │   ├── Nanopore/ -> /proj/genomeanalysis2023/Genome_Analysis/1_Zhang_2017/genomics_data/Nanopore/
+│   │   └── PacBio/ -> /proj/genomeanalysis2023/Genome_Analysis/1_Zhang_2017/genomics_data/PacBio/
+│   ├── reference_genome/
 │   │   ├── reference.fasta
-│   │   ├── reference.fasta.*
-│   └── transcriptomics_data
+│   │   └── reference.fasta.*
+│   └── transcriptomics_data/
 │       ├── RNA-Seq_BH -> /proj/genomeanalysis2023/Genome_Analysis/1_Zhang_2017/transcriptomics_data/RNA-Seq_BH
 │       ├── RNA-Seq_Serum -> /proj/genomeanalysis2023/Genome_Analysis/1_Zhang_2017/transcriptomics_data/RNA-Seq_Serum
 │       ├── Tn-Seq_BHI -> /proj/genomeanalysis2023/Genome_Analysis/1_Zhang_2017/transcriptomics_data/Tn-Seq_BHI
 │       ├── Tn-Seq_HSerum -> /proj/genomeanalysis2023/Genome_Analysis/1_Zhang_2017/transcriptomics_data/Tn-Seq_HSerum
 │       └── Tn-Seq_Serum -> /proj/genomeanalysis2023/Genome_Analysis/1_Zhang_2017/transcriptomics_data/Tn-Seq_Serum
-├── scripts
-│   ├── *.sh
-├── slurm_messages
+├── scripts/
+│   └── *.sh
+├── slurm_messages/
 │   ├── *.err
-│   ├── *.out
-└── trimmed_data
+│   └── *.out
+└── trimmed_data/
     ├── illumina_trimmed_paired_*.fq.gz
     └── illumina_trimmed_unpaired_*.fq.gz
 </pre>
