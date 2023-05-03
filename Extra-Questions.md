@@ -32,6 +32,7 @@ No reads have been discarded.
 
 
 
+
 - How is the quality of your data after trimming?
 
 The overall quality has not been changed as the data was already high quality pre-trimming and did not have any adapters. The lengths of some reads decreased due to the trimming of low quality bases but overall, the read quality is still high.
@@ -88,6 +89,7 @@ Read correction is the step where the assembler corrects errors in the reads bef
 - How different do different assemblers perform for the same data?
 
 
+
 - Can you see any other letter apart from AGTC in your assembly? If so, what are
 those?
 
@@ -103,7 +105,9 @@ N50 is the length of the shortest contig in the group of contigs that make up 50
 
 
 
+
 - Why do you think your assembly is better/worse than the public one?
+
 
 
 
@@ -168,11 +172,22 @@ A higher number of threads means that our analysis will go faster but it will re
 ### Mapping
 
 - What percentage of your reads map back to your contigs? Why do you think that is?
+
+
+
 - What potential issues can cause mRNA reads not to map properly to genes in the chromosome? Do you expect this to differ between prokaryotic and eukaryotic projects?
+
+
 - What percentage of reads map to genes?
+
+
 - How many reads do not map to genes? What does that mean? How does that
 relate to the type of sequencing data you are mapping?
+
+
 - What do you interpret from your read coverage differences across the genome?
+
+
 - Do you see big differences between replicates?
 
 ### Post-mapping analyses
@@ -197,7 +212,6 @@ VCF and BCF files store variant information. The VCF file has a header that give
 - What is the distribution of the counts per gene? Are most genes expressed? How many counts would indicate that a gene is expressed?
 
 <img src="https://github.com/yaseminutkueri/GenomeAnalysis/blob/main/differential_expression_analysis/gene_expression_counts.png" width="500">
-
 
 ### Expression analyses
 
