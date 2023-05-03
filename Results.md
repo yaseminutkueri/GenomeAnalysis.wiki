@@ -47,6 +47,12 @@ The Mummerplot graphs visualise the comparison between the assembly (y axis) and
 |:-------------------------:|:-------------------------:|
 <img src="https://github.com/yaseminutkueri/GenomeAnalysis/blob/main/quality_checks/canu_assembly/mummerplot_evaluation/canu_assembly_mummerplot.png" width="300" height="300"> |  <img src="https://github.com/yaseminutkueri/GenomeAnalysis/blob/main/quality_checks/spades_assembly/mummerplot_evaluation/spades_assembly_mummerplot.png" width="300" height="300">
 
+## Functional and Structural Annotation
+
+### Annotation of the Canu assembly
+
+
+
 ## Synteny comparison
 
 ### BLAST result
