@@ -111,11 +111,6 @@ N50 is the length of the shortest contig in the group of contigs that make up 50
 
 
 
-- When running metaQuast for a metagenome, it may happen that very few contigs
-map back to the reference genomes.
-
--  Is this expected?
--  Does that mean your assembly is bad? Why?
 
 ### Annotation
 
@@ -189,6 +184,7 @@ relate to the type of sequencing data you are mapping?
 
 
 - Do you see big differences between replicates?
+
 
 ### Post-mapping analyses
 
