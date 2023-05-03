@@ -30,7 +30,7 @@ No reads have been discarded.
 
 - How can this affect your future analyses and results?
 
-
+-
 
 
 - How is the quality of your data after trimming?
