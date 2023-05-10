@@ -28,11 +28,6 @@ I do not observe issues in my data but some possible reasons for issues could be
 
 No reads have been discarded.
 
-- How can this affect your future analyses and results?
-
--
-
-
 - How is the quality of your data after trimming?
 
 The overall quality has not been changed as the data was already high quality pre-trimming and did not have any adapters. The lengths of some reads decreased due to the trimming of low quality bases but overall, the read quality is still high.
@@ -54,11 +49,13 @@ if the average is below the threshold.
 
 - What information can you get from the plots and reports given by the assembler (if you get any)?
 
+Canu provides a report with the length distribution of the reads, the length of each contig and statistics about each one of the three steps. 
+Spades provides the assembly graph. This can be used to visualise the assembly using a graph and be used to fix problems with the assembly using other methods. 
 
 
 - What intermediate steps generate informative output about the assembly?
 
-
+During the Canu run, the preprocessing gives a report of the reads like the distribution of their length and quality. With each further step, the number of reads and read length distributions are given again if they have changed.
 
 - How many contigs do you expect? How many do you obtain?
 
@@ -88,7 +85,7 @@ Read correction is the step where the assembler corrects errors in the reads bef
 
 - How different do different assemblers perform for the same data?
 
-
+Only one assembler has been used for each read file so our results are not directly comparable. However, it can be said that Canu performs better with long reads while Spades is a better choice for hybrid assemblies and short reads. If the same reads were used in both assemblers, one of them would perform less due to the algorithms they use and the assumptions they make.
 
 - Can you see any other letter apart from AGTC in your assembly? If so, what are
 those?
@@ -103,13 +100,11 @@ N50 is the length of the shortest contig in the group of contigs that make up 50
 
 - How does your assembly compare with the reference assembly? What can have caused the differences?
 
-
-
+When compared to the reference genome, my assembly includes more contigs that correspond to the plasmids. The reference only includes the chromosome sequence. If we only take into account the chromosome sequence, my assembly does not map fully. The reason for the difference could be due to errors made by the assembler or because the reads originate from different strains. There could be differences in the genomes of two different strains even if they are the same species.
 
 - Why do you think your assembly is better/worse than the public one?
 
-
-
+My assembly most likely represents this strain better than the reference genome. Since this strain survives well in human serum, its genome should have differences from the other strains. So, it can't be expected for my assembly to match the reference genome completely. While some differences can be errors, some of them would be the reason why this strain has higher survival.
 
 
 ### Annotation
@@ -142,8 +137,7 @@ We can compare out annotations to literature, if it exists. We can check for uni
 - How comparable are the results obtained from two different structural annotation
 softwares?
 
-
-
+The results of the annotation depend on the databases used by the softwares and the algorithms they use. So, they would not give exactly the same output. However, if we use the same assembly in two different softwares, we would expect some annotations to be identical as there would be genes that are conserved and easier to annotate than others.
 
 ### Homology search
 
@@ -202,6 +196,12 @@ VCF and BCF files store variant information. The VCF file has a header that give
 <img src="https://upload.wikimedia.org/wikipedia/commons/3/39/Binary_BCF_versus_VCF_format.png" width="500">
 
 - What is the difference between the variant quality, the mapping quality and the fastq quality?
+
+Variant quality is a measure of confidence of a variant call. It is calculated based on the likelihood of the variant call being true or false.
+
+Mapping quality is a measure of the confidence in the alignment of a read to a reference genome. It is calculated based on the number of possible mapping positions for the read and the quality of the best mapping position. 
+
+FASTQ quality is a measure of the confidence in the base call accuracy of the sequencing data. It is calculated based on the probability of the base call being incorrect.
 
 ### Read counting
 
