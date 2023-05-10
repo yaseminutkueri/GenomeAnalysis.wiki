@@ -82,7 +82,9 @@ Contigs 2, 5, 7 and 9 are mapped almost fully to the plasmids. So, we can say th
 
 ## Differential expression analysis
 
-HTSeq-count was used to count the reads for each gene in each sample and then Deseq2 was used for the differential expression analysis. Following the method used by the paper, the genes with an adjusted p value < 0.05 and a log2FoldChange value < 0.5 or > 2 were kept for future analysis. The top 40 genes with the most significant adjusted p values and highest Log2FoldChange values were used for the heatmap. 12 out of these 40 genes were annotated as hypothetical proteins. The others are given in the table below the heatmap with the gene names and their products. All 40 of the genes are found in contig 1, which has been previously proven to be the chromosome.
+HTSeq-count was used to count the reads for each gene in each sample and then Deseq2 was used for the differential expression analysis. Following the method used by the paper, the genes with an adjusted p value < 0.05 and a log2FoldChange value < 0.5 or > 2 were kept for future analysis. 1726 genes passed these threshold. 
+
+The top 40 genes with the most significant adjusted p values and highest Log2FoldChange values were used for the heatmap. 12 out of these 40 genes were annotated as hypothetical proteins. The others are given in the table below the heatmap with the gene names and their products. All 40 of the genes are found in contig 1, which has been previously proven to be the chromosome.
 
 As can be seen from the heatmap, all but 2 of the top 40 genes are upregulated in the bacteria that grow in the serum. Most noteably, the purX genes that are involved in the purine metabolism are all upregulated in the bacteria that grow in the serum. Aside from the purine metabolism, there are three genes involved in petrobactin binding that were also all upregulated and some genes involved in oligopeptide transport. The two genes that are lower expressed in the serum are lacC1 and lacS. lacS is responsible for the transport of beta galactosides into the cell and lacC1 is involved in the carbohydrate mechanism.
 
@@ -98,25 +100,25 @@ The paper has found 37 significantly differentially expressed genes, 29 located 
 | EFEADKAH_00314 |         yghA         |               putative oxidoreductase YghA               |
 | EFEADKAH_00580 |         ydhF         |                    Oxidoreductase YdhF                   |
 | EFEADKAH_00581 |         purD         |            Phosphoribosylamine--glycine ligase           |
-| EFEADKAH_00582 |         purH         |       Bifunctional purine biosynthesis <br> protein PurH      |
-| EFEADKAH_00583 |         purN         |        Phosphoribosylglycinamide <br> formyltransferase       |
-| EFEADKAH_00584 |         purM         |      Phosphoribosylformylglycinamidine <br> cyclo-ligase      |
+| EFEADKAH_00582 |         purH         |       Bifunctional purine biosynthesis protein PurH      |
+| EFEADKAH_00583 |         purN         |        Phosphoribosylglycinamide formyltransferase       |
+| EFEADKAH_00584 |         purM         |      Phosphoribosylformylglycinamidine cyclo-ligase      |
 | EFEADKAH_00585 |         purF         |              Amidophosphoribosyltransferase              |
-| EFEADKAH_00586 |         purL         |  Phosphoribosylformylglycinamidine <br> synthase subunit PurL |
-| EFEADKAH_00587 |         purQ         |  Phosphoribosylformylglycinamidine <br> synthase subunit PurQ |
-| EFEADKAH_00588 |         purS         |  Phosphoribosylformylglycinamidine <br> synthase subunit PurS |
-| EFEADKAH_00589 |         purC         | Phosphoribosylaminoimidazole <br> succinocarboxamide synthase |
+| EFEADKAH_00586 |         purL         |  Phosphoribosylformylglycinamidine synthase subunit PurL |
+| EFEADKAH_00587 |         purQ         |  Phosphoribosylformylglycinamidine synthase subunit PurQ |
+| EFEADKAH_00588 |         purS         |  Phosphoribosylformylglycinamidine synthase subunit PurS |
+| EFEADKAH_00589 |         purC         | Phosphoribosylaminoimidazole succinocarboxamide synthase |
 | EFEADKAH_00663 |        folT_1        |                  Folate transporter FolT                 |
-| EFEADKAH_01549 |         yclN         |      Petrobactin import system <br> permease protein YclN     |
-| EFEADKAH_01550 |         yclO         |      Petrobactin import system <br> permease protein YclO     |
+| EFEADKAH_01549 |         yclN         |      Petrobactin import system permease protein YclN     |
+| EFEADKAH_01550 |         yclO         |      Petrobactin import system permease protein YclO     |
 | EFEADKAH_01552 |         yclQ         |             Petrobactin-binding protein YclQ             |
 | EFEADKAH_01570 |         bioY2        |                 Biotin transporter BioY2                 |
 | EFEADKAH_01857 |         lacS         |                     Lactose permease                     |
-| EFEADKAH_02156 |         celB         |       PTS system cellobiose-specific <br> EIIC component      |
-| EFEADKAH_02199 |        clpP_1        |      ATP-dependent Clp protease <br> proteolytic subunit      |
+| EFEADKAH_02156 |         celB         |       PTS system cellobiose-specific EIIC component      |
+| EFEADKAH_02199 |        clpP_1        |      ATP-dependent Clp protease proteolytic subunit      |
 | EFEADKAH_02307 |         dppE         |              Dipeptide-binding protein DppE              |
-| EFEADKAH_02309 |         oppB         |    Oligopeptide transport system <br> permease protein OppB   |
-| EFEADKAH_02310 |         dppC         |     Dipeptide transport system <br> permease protein DppC     |
-| EFEADKAH_02311 |        oppD_2        |      Oligopeptide transport <br> ATP-binding protein OppD     |
-| EFEADKAH_02312 |        oppF_2        |      Oligopeptide transport <br> ATP-binding protein OppF     |
-| EFEADKAH_02313 | ab initio prediction |           IS200/IS605 family <br> transposase ISEfa4          |
+| EFEADKAH_02309 |         oppB         |    Oligopeptide transport system permease protein OppB   |
+| EFEADKAH_02310 |         dppC         |     Dipeptide transport system permease protein DppC     |
+| EFEADKAH_02311 |        oppD_2        |      Oligopeptide transport ATP-binding protein OppD     |
+| EFEADKAH_02312 |        oppF_2        |      Oligopeptide transport ATP-binding protein OppF     |
+| EFEADKAH_02313 | ab initio prediction |           IS200/IS605 family transposase ISEfa4          |
