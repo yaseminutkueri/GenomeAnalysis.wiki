@@ -162,7 +162,14 @@ A higher number of threads means that our analysis will go faster but it will re
 
 - What percentage of your reads map back to your contigs? Why do you think that is?
 
-
+|   **Sample**   | **Mapped %** |
+|:--------------:|:------------:|
+| **ERR1797969** |     98.25    |
+| **ERR1797970** |     98.35    |
+| **ERR1797971** |     98.30    |
+| **ERR1797972** |     98.59    |
+| **ERR1797973** |     98.65    |
+| **ERR1797974** |     98.64    |
 
 - What potential issues can cause mRNA reads not to map properly to genes in the chromosome? Do you expect this to differ between prokaryotic and eukaryotic projects?
 
