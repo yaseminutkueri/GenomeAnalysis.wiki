@@ -51,7 +51,41 @@ The Mummerplot graphs visualise the comparison between the assembly (y axis) and
 
 ### Annotation of the Canu assembly
 
+CDS, tmRNA, tRNA and rRNA have been detected. The counts per contig and per feature type can be found in the tables below.
 
+|    **Contig**   | **Number of Annotations** |
+|:---------------:|:-------------------------:|
+| **tig00000001** |            2775           |
+| **tig00000002** |            216            |
+| **tig00000003** |             43            |
+| **tig00000004** |             29            |
+| **tig00000005** |             51            |
+| **tig00000006** |             23            |
+| **tig00000007** |             30            |
+| **tig00000008** |             35            |
+| **tig00000009** |             23            |
+
+Feature type | Count
+-- | --
+CDS | 3118
+tmRNA | 1
+tRNA | 70
+rRNA | 18
+
+### Antibiotic Resistance Genes
+
+Out of all the annotations, 8 are related to drug resistance. 6 are found in the chromosome (contig 1) and 2 are found in contig 5, which has been mapped to plasmid 2. The annotations for the 8 genes are as follows.
+
+<pre>
+tig00000001	Prodigal:002006	CDS	463480	464664	.	+	0	ID=EFEADKAH_00475;Name=tetA;gene=tetA;inference=ab initio prediction:Prodigal:002006,similar to AA sequence:UniProtKB:P02981;locus_tag=EFEADKAH_00475;product=Tetracycline resistance protein%2C class C
+tig00000001	Prodigal:002006	CDS	614833	615075	.	+	0	ID=EFEADKAH_00624;Name=fosX;db_xref=COG:COG0346;gene=fosX;inference=ab initio prediction:Prodigal:002006,similar to AA sequence:UniProtKB:Q8Y6I2;locus_tag=EFEADKAH_00624;product=Fosfomycin resistance protein FosX
+tig00000001	Prodigal:002006	CDS	995004	995936	.	-	0	ID=EFEADKAH_01039;eC_number=3.6.3.-;Name=lnrL;db_xref=COG:COG1131;gene=lnrL;inference=ab initio prediction:Prodigal:002006,similar to AA sequence:UniProtKB:P94440;locus_tag=EFEADKAH_01039;product=Linearmycin resistance ATP-binding protein LnrL
+tig00000001	Prodigal:002006	CDS	1156345	1157817	.	-	0	ID=EFEADKAH_01171;Name=bmr3;gene=bmr3;inference=ab initio prediction:Prodigal:002006,similar to AA sequence:UniProtKB:P96712;locus_tag=EFEADKAH_01171;product=Multidrug resistance protein 3
+tig00000001	Prodigal:002006	CDS	2560737	2562488	.	+	0	ID=EFEADKAH_02578;eC_number=3.6.3.-;Name=yheI;db_xref=COG:COG1132;gene=yheI;inference=ab initio prediction:Prodigal:002006,similar to AA sequence:UniProtKB:O07550;locus_tag=EFEADKAH_02578;product=putative multidrug resistance ABC transporter ATP-binding/permease protein YheI
+tig00000001	Prodigal:002006	CDS	2562488	2564272	.	+	0	ID=EFEADKAH_02579;eC_number=3.6.3.-;Name=yheH;db_xref=COG:COG1132;gene=yheH;inference=ab initio prediction:Prodigal:002006,similar to AA sequence:UniProtKB:O07549;locus_tag=EFEADKAH_02579;product=putative multidrug resistance ABC transporter ATP-binding/permease protein YheH
+tig00000005	Prodigal:002006	CDS	5935	6966	.	+	0	ID=EFEADKAH_03064;eC_number=6.1.2.1;Name=vanA_1;gene=vanA_1;inference=ab initio prediction:Prodigal:002006,similar to AA sequence:UniProtKB:P25051;locus_tag=EFEADKAH_03064;product=Vancomycin/teicoplanin A-type resistance protein VanA
+tig00000005	Prodigal:002006	CDS	38357	39388	.	+	0	ID=EFEADKAH_03104;eC_number=6.1.2.1;Name=vanA_2;gene=vanA_2;inference=ab initio prediction:Prodigal:002006,similar to AA sequence:UniProtKB:P25051;locus_tag=EFEADKAH_03104;product=Vancomycin/teicoplanin A-type resistance protein VanA
+</pre>
 
 ## Synteny comparison
 
