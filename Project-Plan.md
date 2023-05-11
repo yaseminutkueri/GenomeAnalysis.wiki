@@ -28,9 +28,9 @@ Extra analysis:
 | **Genome assembly with Illumina and Nanopore reads** | Trimmed Illumina FASTQ and Nanopore FASTA |       FASTQ       |    Spades    |         spades.py [[script]](https://github.com/yaseminutkueri/GenomeAnalysis/blob/main/scripts/spades_assembly.sh)   |       Completed   |        2 hours        |        12/04/2023       |
 |                **Assembly evaluation**               |                   FASTQ                   | Evaluation report |  MUMmerplot  |   mummer, mummerplot     [[canu assembly]](https://github.com/yaseminutkueri/GenomeAnalysis/blob/main/scripts/mummerplot_assembly_evaluation_canu_assembly.sh) [[spades assembly]](https://github.com/yaseminutkueri/GenomeAnalysis/blob/main/scripts/mummerplot_assembly_evaluation_spades_assembly.sh)        | Completed           |       5 minutes       |        12/04/2023       |
 |              **Plasmid identification**              |                   FASTQ                   |          BLAST results         |     BLAST    |      blastn [[script]](https://github.com/yaseminutkueri/GenomeAnalysis/blob/main/scripts/blast_per_contig.sh)       |     Completed       |           1 hour per contig            |        19/04/2023       |
-|                   **SNPs calling**                   |                   FASTQ                   |        VCF        |   BCFtools   |             |            |       90 minutes      |        19/04/2023       |
-|     **Evaluate antibiotic resistance potential**     |                                           |                   |              |             |            |                       |        25/04/2023       |
-|        **Identify essential genes for growth**       |                                           |                   |              |             |            |                       |        25/04/2023       |
+|                   **SNPs calling**                   |                                     |               |     |             |            |            |               |
+|     **Evaluate antibiotic resistance potential**     |                   Annotation file                        |                   |              |             |            |                       |        11/05/2023       |
+|        **Identify essential genes for growth**       |               Annotation file and DESeq results                            |                   |              |             |            |                       |        11/05/2023       |
 
 # Data Management
 
