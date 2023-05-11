@@ -115,8 +115,9 @@ CDS, tmRNA, tRNA and rRNA have been detected.
 
 - How many features of each kind are detected in your contigs? Do you detect the same number of features as the authors? How do they differ?
 
-CDS | 3118
+Feature type | Count
 -- | --
+CDS | 3118
 tmRNA | 1
 tRNA | 70
 rRNA | 18
@@ -162,6 +163,8 @@ A higher number of threads means that our analysis will go faster but it will re
 
 - What percentage of your reads map back to your contigs? Why do you think that is?
 
+The percentage of RNASeq reads that map to my assembly for each sample are given in the table. The unmapped regions could be due to errors in my assembly or repeat regions, even though the bacterial genome does not have many of those.
+
 |   **Sample**   | **Mapped %** |
 |:--------------:|:------------:|
 | **ERR1797969** |     98.25    |
@@ -173,19 +176,25 @@ A higher number of threads means that our analysis will go faster but it will re
 
 - What potential issues can cause mRNA reads not to map properly to genes in the chromosome? Do you expect this to differ between prokaryotic and eukaryotic projects?
 
+Eukaryotic mapping would have more problems since eukaryotic genomes have a lot of repeat regions. This makes it harder to map the mRNA reads correctly because it is not possible to understand which section the reads should be mapped to. With prokaryotic genomes, it is easier but still not perfect. There are some repeat regions, though not as common as the eukaryotic genomes. 
 
 - What percentage of reads map to genes?
+
 
 
 - How many reads do not map to genes? What does that mean? How does that
 relate to the type of sequencing data you are mapping?
 
 
+
 - What do you interpret from your read coverage differences across the genome?
+
+
 
 
 - Do you see big differences between replicates?
 
+No, the statistics for the samples from the same condition are very similar.
 
 ### Post-mapping analyses
 
@@ -219,10 +228,27 @@ FASTQ quality is a measure of the confidence in the base call accuracy of the se
 ### Expression analyses
 
 - If your expression results differ from those in the published article, why could it be?
+
+The expression results are different between my results and the published article. The difference could be caused by the number of samples included in the analysis, the method used to count the reads or the mapping of the reads. My assembly is also different from theirs, which leads to reads being mapped to different sections of the assembly and resulting in different expression counts.
+
 - How do the different samples and replicates cluster together?
+
+The samples that were grown in serum and BH cluster together. Their expression levels are similar within each group, which is an expected and positive result.
+
 - What effect and implications has the p-value selection in the expression results?
+
+The p value helps us evaluate if the difference between the expression levels are statistically significant or not. A p value < 0.05 means that the difference in the expression levels is significant, it is not likely to have happened by chance. So, those results are the ones we should accept at showing real difference between the two conditions.
+
 - What is the q-value and how does it differ from the p-value? Which one should you
 use to determine if the result is statistically significant?
+
+The q value is the multiple testing corrected p value. We should use the q value for our results since we have multiple null hypotheses that we are testing for simultaneously.
+
 - Do you need a normalization step? What would you normalize against? Does
 DESeq do it?
+
+Normalization is required to account for differences like library sizes and gene length. The goal is to remove artificial differences and only compare the biological differences when we check for differential expression. DESeq internally normalizes the reads based on the geometric mean for each gene across all samples.
+
 - What would you do to increase the statistical power of your expression analysis?
+
+We could include more samples from each condition in order to be more confident about our expression levels. More replicates lead to higher confidence.
