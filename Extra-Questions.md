@@ -185,11 +185,21 @@ Eukaryotic mapping would have more problems since eukaryotic genomes have a lot 
 - How many reads do not map to genes? What does that mean? How does that
 relate to the type of sequencing data you are mapping?
 
+The data we have mapped is RNA-Seq reads from Illumina sequencing. It is possible that these reads were not mapped because of an error in the assembly. Since they are RNA reads, we would expect them to map to genes that are being expressed. So, the unmapped reads are due to errors with the sequencing, assembly or mapping processes.  
+
+| Sample           | Number of reads not mapped to any features |
+|------------------|--------------------------------------------|
+| ERR1797969_Serum | 8,585,451                                  |
+| ERR1797970_Serum | 9,274,239                                  |
+| ERR1797971_Serum | 9,321,737                                  |
+| ERR1797972_BH    | 2,149,632                                  |
+| ERR1797973_BH    | 2,143,612                                  |
+| ERR1797974_BH    | 2,040,556                                  |
 
 
 - What do you interpret from your read coverage differences across the genome?
 
-
+The coverage plots of the BAM files visualised by Artemis show that the Serum and BH samples show differences in coverage in some genes. There is very little variation between samples from the same condition. The fact that the two conditions have different coverages in different genes means that their expression levels differ. When we look at the differentially expressed genes, we see a big difference in the coverage plots. Which supports our findings.
 
 
 - Do you see big differences between replicates?
