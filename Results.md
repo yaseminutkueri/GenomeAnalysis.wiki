@@ -76,6 +76,8 @@ rRNA | 18
 
 Out of all the annotations, 8 are related to drug resistance. 6 are found in the chromosome (contig 1) and 2 are found in contig 5, which has been mapped to plasmid 2. The annotations for the 8 genes are as follows.
 
+The two genes in contig 5 are annotated to be vancomycin resistance genes. The strain we are working on is called vancomycin-resistant Enterococcus faecium. So, we can attribute the resistance to these two annotations found in the plasmid.
+
 <pre>
 tig00000001	Prodigal:002006	CDS	463480	464664	.	+	0	ID=EFEADKAH_00475;Name=tetA;gene=tetA;inference=ab initio prediction:Prodigal:002006,similar to AA sequence:UniProtKB:P02981;locus_tag=EFEADKAH_00475;product=Tetracycline resistance protein%2C class C
 tig00000001	Prodigal:002006	CDS	614833	615075	.	+	0	ID=EFEADKAH_00624;Name=fosX;db_xref=COG:COG0346;gene=fosX;inference=ab initio prediction:Prodigal:002006,similar to AA sequence:UniProtKB:Q8Y6I2;locus_tag=EFEADKAH_00624;product=Fosfomycin resistance protein FosX
