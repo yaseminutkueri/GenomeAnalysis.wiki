@@ -180,7 +180,14 @@ Eukaryotic mapping would have more problems since eukaryotic genomes have a lot 
 
 - What percentage of reads map to genes?
 
-
+| Sample           | Total Number of Reads | # Not Mapped to Any Features | # Mapped to Genes | % Mapped to Genes |
+|------------------|-----------------------|------------------------------|-------------------|-------------------|
+| ERR1797969_Serum | 26,172,315            | 8,585,451                    | 17,586,864        | 67.20       |
+| ERR1797970_Serum | 29,422,980            | 9,274,239                    | 20,148,741        | 68.48       |
+| ERR1797971_Serum | 28,111,999            | 9,321,737                    | 18,790,262        | 66.84       |
+| ERR1797972_BH    | 27,538,352            | 2,149,632                    | 25,388,720        | 92.19       |
+| ERR1797973_BH    | 27,418,670            | 2,143,612                    | 25,275,058        | 92.18       |
+| ERR1797974_BH    | 24,849,674            | 2,040,556                    | 22,809,118        | 91.79       |
 
 - How many reads do not map to genes? What does that mean? How does that
 relate to the type of sequencing data you are mapping?
