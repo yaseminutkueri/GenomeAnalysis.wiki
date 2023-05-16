@@ -240,6 +240,8 @@ FASTQ quality is a measure of the confidence in the base call accuracy of the se
 
 - What is the distribution of the counts per gene? Are most genes expressed? How many counts would indicate that a gene is expressed?
 
+Most of the genes are expressed. Out of 3118 genes, on average 150 of them have a count of 0 for the six samples. If we increase the threshold to 10, the number increases to 300 which still means that the majority of the genes are expressed. There is no universal threshold for gene expression cutoff. However, looking at the histogram in more detail shows that there is a drop at number of genes that have 8 reads. So, we could use 8 as the threshold for this analysis.
+
 <img src="https://github.com/yaseminutkueri/GenomeAnalysis/blob/main/differential_expression_analysis/gene_expression_counts.png" width="500">
 
 ### Expression analyses
